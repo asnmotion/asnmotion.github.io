@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bekal CPNS 2026 · @asn.motion</title>
+<meta name="description" content="Web Cari Formasi CPNS 2026, Excel Pilih Formasi, dan Peta Hafalan TWK gratis dari @asn.motion.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap">
+<style>
+/* Layout: satu kolom sempit seperti kartu story, langit gurun di atas, kartu krem bertumpuk (gaya @asn.motion) */
+:root{
+  --sky-1:#6CBEEC; --sky-2:#D6E8F0; --sand-1:#E8C48E; --sand-2:#D9B67F;
+  --bg:#F2E5CA; --card:#FDF6EB; --card-2:#F2E5CA; --line:#DEC69E; --shadow:#C9A876;
+  --ink:#3A2A1C; --ink-2:#5E4A36; --muted:#AC8254;
+  --orange:#F6A424; --orange-d:#C9801A; --navy:#24446E; --green:#349648;
+  --mint:#D0ECCC; --pink:#FAD6D4; --red:#D63A34; --gold:#FBE08E;
+  --on-dark:#FDF6EB; --chip:#3A2A1C; --hero-ink:#2E251B;
+  --font:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --sky-1:#1B2D4A; --sky-2:#3A3550; --sand-1:#6B5236; --sand-2:#584330;
+  --bg:#1F1912; --card:#2B231A; --card-2:#382D21; --line:#54432F; --shadow:#120E0A;
+  --ink:#F5EBDB; --ink-2:#D9C8B0; --muted:#C9A876;
+  --mint:#21402A; --pink:#4A2422; --gold:#FBE08E; --chip:#120E0A; --hero-ink:#F5EBDB; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --sky-1:#1B2D4A; --sky-2:#3A3550; --sand-1:#6B5236; --sand-2:#584330;
+  --bg:#1F1912; --card:#2B231A; --card-2:#382D21; --line:#54432F; --shadow:#120E0A;
+  --ink:#F5EBDB; --ink-2:#D9C8B0; --muted:#C9A876;
+  --mint:#21402A; --pink:#4A2422; --gold:#FBE08E; --chip:#120E0A; --hero-ink:#F5EBDB; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-weight:500;font-size:16px;line-height:1.55}
+b,strong{font-weight:700}
+a{color:inherit}
+.hero{position:relative;overflow:hidden;background:linear-gradient(var(--sky-1),var(--sky-2));
+  margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px)}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.handle{background:rgba(46,37,27,.85);color:#fff;font-weight:700;font-size:15px;padding:6px 16px;border-radius:40px;text-decoration:none}
+.free{background:var(--red);color:#fff;font-weight:800;font-size:12px;letter-spacing:2px;padding:6px 14px;border-radius:40px}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1fr 120px;gap:8px;align-items:end;padding-block:22px 0}
+.hero h1{margin:0;font-weight:800;font-size:clamp(28px,7.6vw,40px);line-height:1.12;color:var(--hero-ink);text-wrap:balance}
+.hero h1 span{background:var(--orange);color:#fff;padding:0 10px;border-radius:12px;box-shadow:0 5px 0 var(--orange-d);display:inline-block;margin-top:6px}
+.hero p{margin:14px 0 0;font-size:15px;color:var(--hero-ink);max-width:34ch}
+.mail{width:120px;height:auto;aspect-ratio:420/470;justify-self:end;margin-bottom:-6px}
+.dunes{display:block;width:100%;height:70px;margin-top:-30px;position:relative;z-index:1}
+.dunes .d1{fill:var(--sand-1)} .dunes .d2{fill:var(--bg)}
+main.wrap{display:flex;flex-direction:column;gap:22px;padding-block:6px 40px}
+.jump{display:flex;gap:8px;flex-wrap:wrap}
+.jump a{flex:1 1 140px;min-width:0;display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px 12px;text-decoration:none;font-weight:700;font-size:14px;line-height:1.25}
+.jump i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#3A2A1C;display:grid;place-items:center;font-weight:800;font-size:14px}
+.card{background:var(--card);border:3px solid var(--line);border-radius:26px;box-shadow:0 10px 0 var(--shadow);padding:22px 20px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:16px}
+.card.main{border-color:var(--orange)}
+.tag{align-self:flex-start;font-weight:800;font-size:12px;letter-spacing:2px;padding:5px 12px;border-radius:10px;background:var(--orange);color:#3A2A1C}
+.tag.bonus{background:var(--green);color:#fff} .tag.soon{background:var(--navy);color:#fff}
+.card h2{margin:0;font-weight:800;font-size:24px;line-height:1.2;text-wrap:balance}
+.card p{margin:0;color:var(--ink-2)}
+.btns{display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;font-weight:700;font-size:16px;padding:14px 18px;border-radius:16px;border:3px solid transparent;transition:transform .12s}
+.btn small{display:block;font-weight:500;font-size:12.5px;opacity:.85}
+.btn svg{flex:none;width:22px;height:22px}
+.btn.primary{background:var(--orange);color:#2E251B;box-shadow:0 5px 0 var(--orange-d)}
+.btn.ghost{background:var(--card-2);color:var(--ink);border-color:var(--line)}
+.btn.navy{background:var(--navy);color:#fff;box-shadow:0 5px 0 #162C4A}
+.btn:hover{transform:translateY(-2px)} .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.off{pointer-events:none;opacity:.55;box-shadow:none}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.steps li{background:var(--card-2);border-radius:14px;padding:10px 12px;font-size:13.5px;line-height:1.35;display:flex;gap:8px;min-width:0}
+.steps li>b{flex:none;width:22px;height:22px;border-radius:50%;background:var(--chip);color:var(--gold);display:grid;place-items:center;font-size:12px}
+.note{font-size:13.5px;line-height:1.45;background:var(--mint);border-radius:14px;padding:10px 14px;color:var(--ink)}
+.note.warn{background:var(--pink)}
+.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.list li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.list li::before{content:"";flex:none;width:10px;height:10px;margin-top:8px;border-radius:3px;background:var(--orange);transform:rotate(45deg)}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.date{background:var(--card-2);border-radius:16px;padding:12px 14px}
+.date small{display:block;font-size:12px;font-weight:700;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
+.date b{display:block;font-size:17px;line-height:1.3;font-variant-numeric:tabular-nums}
+.src{font-size:12px;color:var(--muted)}
+.scam{display:flex;gap:12px;align-items:flex-start;background:var(--pink);border-radius:20px;padding:16px}
+.scam svg{flex:none;width:28px;height:28px}
+.scam p{margin:0;font-size:14px;line-height:1.45}
+footer{text-align:center;font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:10px;align-items:center}
+footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:40px;padding:8px 20px;text-decoration:none}
+@media (max-width:380px){.steps{grid-template-columns:1fr}.hero-in{grid-template-columns:1fr 90px}.mail{width:90px}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+
+.sec-h{margin:8px 0 -6px;font-weight:800;font-size:15px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+.price{font-weight:800;font-size:22px;color:var(--ink)!important}
+.card .list{margin-top:-2px}
+</style>
+</head><body>
+<header class="hero">
+ <div class="wrap">
+  <div class="top"><a class="handle" href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">@asn.motion</a><span class="free">CPNS 2026</span></div>
+  <div class="hero-in">
+   <div><h1>Bekal CPNS 2026 <span>dari Mail</span></h1>
+    <p>Mulai dari yang gratis dulu: cari formasi yang cocok sama ijazahmu.</p></div>
+   <svg class="mail" viewBox="0 0 420 470" role="img" aria-label="Mail, karakter @asn.motion, melambaikan tangan">
+     <ellipse cx="211" cy="440" rx="78" ry="12" fill="#000" opacity=".15"/>
+     <rect x="174" y="296" width="38" height="120" fill="#7A8C3E"/><rect x="212" y="296" width="36" height="120" fill="#5F7232"/>
+     <rect x="160" y="408" width="52" height="28" rx="12" fill="#EDEDE8"/><rect x="211" y="408" width="52" height="28" rx="12" fill="#E2E2DC"/>
+     <path d="M146 190 L138 296" stroke="#24232B" stroke-width="36" stroke-linecap="round"/>
+     <circle cx="138" cy="304" r="18" fill="#F0B98A"/>
+     <rect x="128" y="170" width="144" height="140" rx="24" fill="#24232B"/>
+     <rect x="240" y="176" width="32" height="132" rx="10" fill="#1B1A21"/>
+     <path d="M258 198 L336 80" stroke="#24232B" stroke-width="36" stroke-linecap="round"/>
+     <circle cx="336" cy="70" r="18" fill="#F0B98A"/>
+     <rect x="196" y="156" width="30" height="22" fill="#E0A878"/>
+     <rect x="165" y="76" width="92" height="96" rx="30" fill="#F0B98A"/>
+     <path d="M165 118 Q165 176 211 176 Q257 176 257 118 L240 118 Q236 142 211 142 Q186 142 182 118Z" fill="#7A4A2A"/>
+     <rect x="196" y="121" width="30" height="13" rx="5" fill="#fff"/>
+     <rect x="163" y="90" width="96" height="22" rx="7" fill="#1F1E25"/>
+     <rect x="174" y="98" width="26" height="6" rx="3" fill="#6B6B78"/><rect x="222" y="98" width="26" height="6" rx="3" fill="#6B6B78"/>
+     <path d="M158 88 Q158 44 211 44 Q264 44 264 88Z" fill="#18171C"/>
+     <rect x="236" y="80" width="60" height="13" rx="6.5" fill="#18171C"/>
+     <path d="M188 176 L206 240 M234 176 L216 240" stroke="#E0453E" stroke-width="5" stroke-linecap="round"/>
+     <rect x="192" y="236" width="38" height="50" rx="6" fill="#fff"/>
+     <rect x="199" y="244" width="24" height="7" rx="2" fill="#E0453E"/>
+     <rect x="199" y="257" width="24" height="4" rx="2" fill="#B8B8C0"/><rect x="199" y="265" width="18" height="4" rx="2" fill="#B8B8C0"/>
+    </svg>
+  </div>
+ </div>
+ <svg class="dunes" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true">
+  <path class="d1" d="M0 40 Q60 22 120 36 T240 32 T400 38 V70 H0Z"/><path class="d2" d="M0 56 Q90 40 200 54 T400 50 V70 H0Z"/>
+ </svg>
+</header>
+<main class="wrap">
+ <nav class="jump" aria-label="Isi halaman">
+  <a href="#web"><i>1</i>Web Cari Formasi</a><a href="#gratis2"><i>2</i>File gratis</a><a href="#produk"><i>3</i>Segera hadir</a>
+ </nav>
+ <section class="card main" id="web">
+  <span class="tag">WEB GRATIS</span>
+  <h2>Cari Formasi CPNS 2026</h2><p>Ketik jurusan di ijazahmu, semua formasi CPNS 2026 yang menerima jurusanmu langsung muncul. Lengkap dengan kuota, syarat, gaji, dan tugas jabatannya.</p><ul class="list"><li>Saring per provinsi, cari yang dekat rumah</li><li>Materi SKB per formasi (acuan resmi 2024)</li><li>Data diambil dari SSCASN dan diperbarui berkala</li></ul>
+  <div class="btns"><a class="btn primary" href="https://asnmotion.github.io/cek-formasi/" target="_blank" rel="noopener"><span>Buka web Cari Formasi<small>Gratis · tanpa login</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></section>
+ <h2 class="sec-h" id="gratis2">File gratis</h2>
+ <section class="card" id="excel">
+  <span class="tag bonus">GRATIS</span>
+  <h2>Excel Strategi Pilih Formasi</h2><p>Tulis formasi yang cocok sama ijazahmu, jawab 3 pertanyaan, lalu Excel nyoret yang belum pas dan kasih peringkat.</p>
+  <div class="btns"><a class="btn ghost" href="https://lynk.id/abumuttaqin/87m23xdl2rqj" target="_blank" rel="noopener"><span>Ambil Excel + panduannya<small>File Excel + PDF cara pakai · gratis</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></div></section><section class="card" id="peta">
+  <span class="tag bonus">GRATIS</span>
+  <h2>Peta Hafalan TWK</h2><p>Rangkuman hafalan TWK dalam bentuk peta, lengkap dengan trik cepat ingat.</p>
+  <div class="btns"><a class="btn ghost" href="https://lynk.id/abumuttaqin/k01g00m1dj1g" target="_blank" rel="noopener"><span>Ambil Peta Hafalan TWK<small>PDF · gratis</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></div></section>
+ <h2 class="sec-h" id="produk">Segera hadir</h2>
+ <section class="card" id="paket">
+  <span class="tag soon">SEGERA HADIR</span><h2>Paket Lengkap: Ebook + Formasi Pro</h2><p>Buat yang mau sekalian: pilih formasi dengan Formasi Pro, lalu belajar SKD sampai hari tes pakai ebook.</p><ul class="list"><li>Ebook SKD Tanpa Drama Edisi 2026</li><li>Akses Formasi Pro di web Cari Formasi</li></ul>
+  <div class="btns"><a class="btn navy" href="https://forms.gle/vBMNWovmTqCLK2DC7" target="_blank" rel="noopener"><span>Kabari aku pas rilis<small>Isi form 1 menit · belum dijual</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></a></div></section><section class="card" id="pro">
+  <span class="tag soon">SEGERA HADIR</span><h2>Formasi Pro</h2><p>Fitur tambahan di web Cari Formasi supaya kamu nggak salah pilih formasi.</p><ul class="list"><li>Formasi yang belum bisa kamu lamar dicoret otomatis, lengkap dengan alasannya</li><li>3 pilihan formasi: Incaran, Seimbang, Aman</li><li>Rencana Daftar-ku + checklist materi SKB per formasi</li></ul>
+  <div class="btns"><a class="btn navy" href="https://forms.gle/vBMNWovmTqCLK2DC7" target="_blank" rel="noopener"><span>Kabari aku pas rilis<small>Isi form 1 menit · belum dijual</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></a></div></section><section class="card" id="ebook">
+  <span class="tag soon">SEGERA HADIR</span><h2>Ebook SKD Tanpa Drama Edisi 2026</h2><p>Belajar TWK, TIU, dan TKP dari nol dengan bahasa santai. Ditulis PNS yang ikut seleksi CPNS 2021 dan diangkat CPNS 2022.</p><ul class="list"><li>Materi aturan CPNS 2026, termasuk penalaran induktif, matriks, dan Bahasa Indonesia</li><li>Mind map dan trik menghafal TWK</li><li>Latihan soal + pembahasan, jadwal belajar sambil kerja/kuliah</li></ul>
+  <div class="btns"><a class="btn navy" href="https://forms.gle/vBMNWovmTqCLK2DC7" target="_blank" rel="noopener"><span>Kabari aku pas rilis<small>Isi form 1 menit · belum dijual</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></a></div></section>
+ <section class="card">
+  <h2>Tanggal yang wajib kamu ingat</h2>
+  <div class="dates"><div class="date"><small>Pendaftaran tutup</small><b>21 Des 2026</b></div>
+   <div class="date"><small>Tes SKD</small><b>2–21 Feb 2027</b></div></div>
+  <span class="src">Sumber: Surat BKN No. 7758/B-KS.04.01/SD/K/2026. Cek selalu sscasn.bkn.go.id.</span>
+ </section>
+ <footer>
+  <a class="follow" href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">Follow @asn.motion</a>
+  <span>Semua alat dan materi di sini membantu persiapan, bukan jaminan lolos. Keputusan akhir selalu ikut pengumuman resmi BKN dan instansi.</span>
+ </footer>
+</main>
+</body></html>
