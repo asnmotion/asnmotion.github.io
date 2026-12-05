@@ -142,15 +142,20 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
  .grid2.prod > .card.main{grid-column:1 / -1}
  .grid2.end{grid-template-columns:3fr 2fr}
 }
+.hcta{display:flex;flex-direction:column;align-items:stretch;gap:4px;margin-top:6px;position:relative;z-index:2} .hcta .promo{align-self:flex-start;margin-top:4px!important}
+.hbtn{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#3A2A1C;color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:13px 18px;border-radius:16px;box-shadow:0 5px 0 #1E150C;min-height:48px}
+.hbtn svg{width:20px;height:20px}
+.hlink{align-self:center;font-size:14px;font-weight:700;color:#2E251B;padding:8px 2px;min-height:36px}
+@media (min-width:900px){.hcta{flex-direction:row;align-items:center;gap:18px} .hbtn{min-width:320px}}
 </style>
 </head><body>
 <header class="hero">
  <div class="wrap">
   <div class="top"><a class="handle" href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">@asn.motion</a><span class="free">BARU RILIS</span></div>
   <div class="hero-in">
-   <div><h1>Bekal CPNS 2026 <span>dari Mail</span></h1>
-    <p>Ebook SKD Tanpa Drama dan Formasi Pro sudah rilis. Cari formasinya tetap gratis.</p>
-    <p class="promo" data-promo>🔥 Promo launching sampai <b>Senin 7 Des, 23.59 WIB</b></p></div>
+   <div><h1>Cari formasi CPNS 2026 <span>sesuai ijazahmu</span></h1>
+    <p>Gratis, tanpa login. Dibuat Mail, PNS yang lolos CPNS 2021. Ebook SKD &amp; Formasi Pro juga sudah rilis.</p>
+   </div>
    <svg class="mail" viewBox="0 0 420 470" role="img" aria-label="Mail, karakter @asn.motion, melambaikan tangan">
      <ellipse cx="211" cy="440" rx="78" ry="12" fill="#000" opacity=".15"/>
      <rect x="174" y="296" width="38" height="120" fill="#7A8C3E"/><rect x="212" y="296" width="36" height="120" fill="#5F7232"/>
@@ -175,6 +180,8 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
      <rect x="199" y="257" width="24" height="4" rx="2" fill="#B8B8C0"/><rect x="199" y="265" width="18" height="4" rx="2" fill="#B8B8C0"/>
     </svg>
   </div>
+  <div class="hcta"><a class="hbtn" href="https://asnmotion.my.id/cek-formasi/"><span>🔍 Cari formasi gratis</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a><a class="hlink" href="#pilih">Lihat Ebook &amp; Formasi Pro ↓</a>
+   <p class="promo" data-promo>🔥 Promo launching sampai <b>Senin 7 Des, 23.59 WIB</b></p></div>
  </div>
  <svg class="dunes" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true">
   <path class="d1" d="M0 40 Q60 22 120 36 T240 32 T400 38 V70 H0Z"/><path class="d2" d="M0 56 Q90 40 200 54 T400 50 V70 H0Z"/>
