@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="id" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bekal CPNS 2026 · @asn.motion</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#F6A424">
+<meta name="color-scheme" content="light">
 <meta name="description" content="Web Cari Formasi CPNS 2026, Excel Pilih Formasi, dan Peta Hafalan TWK gratis dari @asn.motion.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap">
@@ -88,6 +89,7 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
 
 .sec-h{margin:8px 0 -6px;font-weight:800;font-size:15px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
 .price{font-weight:800;font-size:22px;color:var(--ink)!important}
+.price small{display:block;font-size:13px;font-weight:600;opacity:.75}
 .card .list{margin-top:-2px}
 .bonus{background:#FFF4CC;border:3px solid #F6A424;border-radius:18px;padding:14px 16px;box-shadow:0 5px 0 #E0B45A}
 .bonus h3{margin:0 0 8px;font-weight:800;font-size:15px;letter-spacing:.5px;color:#8A5A12;text-transform:uppercase}
@@ -101,14 +103,54 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
 .beda li::before{content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;font-size:12px;display:grid;place-items:center}
 .beda li b{display:block;color:var(--ink)}
 .beda li span{color:var(--ink-2)}
+.faq details{border-top:2px solid var(--line);padding:12px 2px}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:800;font-size:15px;color:var(--ink);list-style:none;position:relative;padding-right:28px;line-height:1.4}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:-2px;width:22px;height:22px;border-radius:7px;background:var(--orange);color:#fff;font-weight:800;display:grid;place-items:center}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:8px 0 0;font-size:14px;line-height:1.55;color:var(--ink-2)}
+.promo{display:inline-block;margin-top:12px!important;background:#fff;color:#2E251B!important;font-size:13.5px!important;font-weight:600;padding:6px 12px;border-radius:12px;box-shadow:0 4px 0 rgba(46,37,27,.15)}
+[hidden]{display:none!important}
+.price s{font-size:15px;font-weight:600;opacity:.55;margin-left:6px}
+.pick{display:flex;flex-direction:column;gap:12px}
+.pick .sec-h{margin:0}
+.pick-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.opt{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-areas:"who pp" "what what" "go go" "info info";gap:4px 12px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:3px solid var(--line);border-radius:22px;padding:16px 16px 14px;box-shadow:0 7px 0 var(--shadow);transition:transform .12s}
+.opt .go:hover{transform:translateY(-1px)} .opt a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.opt.hot{border-color:var(--orange);background:#FFF4DC;padding-top:24px}
+.opt .badge{position:absolute;left:14px;top:-12px;background:var(--red);color:#fff;font-weight:800;font-size:11.5px;letter-spacing:1.5px;padding:4px 10px;border-radius:9px}
+.opt .who{grid-area:who;font-weight:800;font-size:18px;line-height:1.25}
+.opt .what{grid-area:what;font-size:14px;color:var(--ink-2);line-height:1.4}
+.opt .pp{grid-area:pp;text-align:right;white-space:nowrap}
+.opt .pp strong{font-weight:800;font-size:19px}
+.opt .pp s{font-size:13px;opacity:.55;margin-right:4px}
+.opt .info{grid-area:info;justify-self:center;font-size:13.5px;font-weight:700;color:var(--ink-2);padding:8px 10px 0;min-height:32px}
+.opt .go{grid-area:go;margin-top:8px;text-decoration:none;color:inherit;display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:15px;background:var(--card-2);border-radius:14px;padding:10px 14px}
+.opt.hot .go{background:var(--orange);color:#2E251B;box-shadow:0 4px 0 var(--orange-d)}
+.opt .go svg{width:20px;height:20px;flex:none}
+.pick .more{margin:0;text-align:center;font-size:13.5px;color:var(--muted)}
+.pick .more a{color:var(--ink-2);font-weight:700}
+.grid2{display:flex;flex-direction:column;gap:22px}
+@media (min-width:900px){
+ .wrap{max-width:1040px}
+ .hero-in{grid-template-columns:1fr 170px} .hero .mail{width:170px} .hero p{max-width:52ch}
+ .pick-grid{grid-template-columns:repeat(3,1fr);align-items:stretch}
+ .opt{grid-template-columns:1fr;grid-template-areas:"who" "what" "pp" "go" "info";align-content:start}
+ .opt .pp{text-align:left} .opt .go{align-self:end}
+ .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+ .grid2.prod > .card.main{grid-column:1 / -1}
+ .grid2.end{grid-template-columns:3fr 2fr}
+}
 </style>
 </head><body>
 <header class="hero">
  <div class="wrap">
-  <div class="top"><a class="handle" href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">@asn.motion</a><span class="free">CPNS 2026</span></div>
+  <div class="top"><a class="handle" href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">@asn.motion</a><span class="free">BARU RILIS</span></div>
   <div class="hero-in">
    <div><h1>Bekal CPNS 2026 <span>dari Mail</span></h1>
-    <p>Mulai dari yang gratis dulu: cari formasi yang cocok sama ijazahmu.</p></div>
+    <p>Ebook SKD Tanpa Drama dan Formasi Pro sudah rilis. Cari formasinya tetap gratis.</p>
+    <p class="promo" data-promo>🔥 Promo launching sampai <b>Senin 7 Des, 23.59 WIB</b></p></div>
    <svg class="mail" viewBox="0 0 420 470" role="img" aria-label="Mail, karakter @asn.motion, melambaikan tangan">
      <ellipse cx="211" cy="440" rx="78" ry="12" fill="#000" opacity=".15"/>
      <rect x="174" y="296" width="38" height="120" fill="#7A8C3E"/><rect x="212" y="296" width="36" height="120" fill="#5F7232"/>
@@ -139,38 +181,58 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
  </svg>
 </header>
 <main class="wrap">
- <nav class="jump" aria-label="Isi halaman">
-  <a href="#web"><i>1</i>Web Cari Formasi</a><a href="#gratis2"><i>2</i>File gratis</a><a href="#produk"><i>3</i>Segera hadir</a>
- </nav>
+ <section class="pick" id="pilih" aria-label="Pilih produk">
+  <h2 class="sec-h">Pilih sesuai kebutuhanmu</h2>
+  <div class="pick-grid"><div class="opt hot">
+   <span class="badge">PALING HEMAT</span><b class="who">Mau semuanya</b><span class="what">Ebook + Formasi Pro + bonus puluhan soal &amp; tryout</span>
+   <span class="pp"><span data-promo><s>Rp69.000</s> <strong>Rp59.000</strong></span><span data-after hidden><strong>Rp69.000</strong></span></span><a class="go" href="https://lynk.id/asnmotion/eem9060ppoy2/checkout" target="_blank" rel="noopener">Ambil Paket <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+   <a class="info" href="#paket">Lihat isinya ↓</a></div><div class="opt">
+   <b class="who">Mau belajar SKD</b><span class="what">Ebook SKD Tanpa Drama + Buku Saku</span>
+   <span class="pp"><strong>Rp49.000</strong></span><a class="go" href="https://lynk.id/asnmotion/qkm74wx2w51j/checkout" target="_blank" rel="noopener">Ambil Ebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+   <a class="info" href="#ebook">Lihat isinya ↓</a></div><div class="opt">
+   <b class="who">Belum submit formasi</b><span class="what">Formasi Pro: coret otomatis + 3 rekomendasi</span>
+   <span class="pp"><strong>Rp24.000</strong></span><a class="go" href="https://lynk.id/asnmotion/xvjp90l2p7lp/checkout" target="_blank" rel="noopener">Ambil Formasi Pro <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+   <a class="info" href="#pro">Lihat isinya ↓</a></div></div>
+  <p class="more"><a href="#detail">Detail isi produk</a> · <a href="#web">Web gratis</a> · <a href="#faq">Tanya jawab</a></p>
+ </section>
  <section class="card main" id="web">
   <span class="tag">WEB GRATIS</span>
   <h2>Cari Formasi CPNS 2026</h2><p>Ketik jurusan di ijazahmu, semua formasi CPNS 2026 yang menerima jurusanmu langsung muncul. Lengkap dengan kuota, syarat, gaji, dan tugas jabatannya.</p><ul class="list"><li>Saring per provinsi, cari yang dekat rumah</li><li>Materi SKB per formasi (acuan resmi 2024)</li><li>Data diambil dari SSCASN dan diperbarui berkala</li></ul>
   <div class="btns"><a class="btn primary" href="https://asnmotion.my.id/cek-formasi/" target="_blank" rel="noopener"><span>Buka web Cari Formasi<small>Gratis · tanpa login</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></section>
+ <h2 class="sec-h" id="detail">Detail produk</h2>
+ <div class="grid2 prod"><section class="card main" id="paket">
+  <span class="tag">PALING HEMAT</span><h2>Paket Lengkap: Ebook + Formasi Pro</h2><p>Buat yang mau sekalian: pilih formasi dengan Formasi Pro, lalu belajar SKD sampai hari tes pakai ebook.</p><ul class="list"><li>Ebook SKD Tanpa Drama Edisi 2026 + Buku Saku</li><li>Akses Formasi Pro di web Cari Formasi sampai 30 Apr 2027</li></ul><div class="bonus"><h3>🎁 Bonus khusus paket</h3><ul><li>Puluhan file latihan soal SKD</li><li>Puluhan paket simulasi &amp; tryout CPNS</li></ul></div><div class="beda"><h3>Kenapa paket?</h3><ul><li><b>Satu alur, bukan dua barang terpisah</b><span>Bab 1 ebook langsung menyambung ke web Cari Formasi dan Formasi Pro.</span></li><li><b>Kepakai dua kali</b><span>Pro membantu sampai pendaftaran tutup, ebook menemanimu belajar sampai hari SKD.</span></li></ul></div><p class="price" data-promo>Rp59.000 <s>Rp69.000</s><small>promo launching 5–7 Des (normal Rp69.000)</small></p><p class="price" data-after hidden>Rp69.000</p>
+  <div class="btns"><a class="btn primary" href="https://lynk.id/asnmotion/eem9060ppoy2/checkout" target="_blank" rel="noopener"><span>Lihat di lynk.id<small>Pembayaran &amp; pengiriman lewat lynk.id</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></section><section class="card" id="ebook">
+  <span class="tag">PRODUK</span><h2>Ebook SKD Tanpa Drama Edisi 2026</h2><p>Belajar TWK, TIU, dan TKP dari nol dengan bahasa santai. Ditulis PNS yang ikut seleksi CPNS 2021 dan diangkat CPNS 2022.</p><ul class="list"><li>Materi aturan CPNS 2026, termasuk penalaran induktif, matriks, dan Bahasa Indonesia</li><li>Mind map dan trik menghafal TWK</li><li>Latihan soal + pembahasan, jadwal belajar sambil kerja/kuliah</li><li>Bonus Buku Saku 12 halaman: rangkuman hafalan &amp; rumus cepat TWK, TIU, TKP</li></ul><div class="beda"><h3>Bedanya dari ebook CPNS pasaran</h3><ul><li><b>Aturan 2026 dicek dari dokumen aslinya</b><span>Passing grade dan aturan main diambil dari KepmenPANRB 674/2026 dan PermenPANRB 18/2026, sumbernya ditulis.</span></li><li><b>Bukan tumpukan ribuan soal</b><span>Tiap pembahasan ada cara dasar, cara cepat, dan jebakannya. Ada Peta Tambal biar tryout gratis mana pun jadi rencana belajar.</span></li><li><b>Mulai dari pilih formasi</b><span>Ada bab milih formasi (tabel Excel atau web Cari Formasi) dan jadwal versi sambil kerja/kuliah.</span></li></ul></div><p class="price">Rp49.000</p>
+  <div class="btns"><a class="btn ghost" href="https://lynk.id/asnmotion/qkm74wx2w51j/checkout" target="_blank" rel="noopener"><span>Lihat di lynk.id<small>Pembayaran &amp; pengiriman lewat lynk.id</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></section><section class="card" id="pro">
+  <span class="tag">PRODUK</span><h2>Formasi Pro</h2><p>Fitur tambahan di web Cari Formasi supaya kamu nggak salah pilih formasi. Paling berguna kalau kamu belum submit formasi di SSCASN (pendaftaran tutup 21 Des 2026).</p><div class="beda"><h3>Bedanya dari web cari formasi lain</h3><ul><li><b>Disaring untukmu, bukan cuma daftar</b><span>Web cari formasi umumnya menampilkan semua formasi. Pro mencoret yang belum bisa kamu lamar, lengkap dengan alasannya.</span></li><li><b>Saran keputusan, bukan urutan angka</b><span>Hasilnya 3 pilihan berlapis (Incaran, Seimbang, Aman) dengan alasan di tiap pilihan.</span></li><li><b>Langsung nyambung ke persiapan SKB</b><span>Formasi pilihanmu dapat checklist materi SKB (acuan resmi 2024) dan rencana daftar.</span></li></ul></div><p class="price">Rp24.000 <small>akses sampai 30 Apr 2027</small></p>
+  <div class="btns"><a class="btn ghost" href="https://lynk.id/asnmotion/xvjp90l2p7lp/checkout" target="_blank" rel="noopener"><span>Lihat di lynk.id<small>Pembayaran &amp; pengiriman lewat lynk.id</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></section></div>
  <h2 class="sec-h" id="gratis2">File gratis</h2>
- <section class="card" id="excel">
-  <span class="tag bonus">GRATIS</span>
-  <h2>Excel Strategi Pilih Formasi</h2><p>Tulis formasi yang cocok sama ijazahmu, jawab 3 pertanyaan, lalu Excel nyoret yang belum pas dan kasih peringkat.</p>
-  <div class="btns"><a class="btn ghost" href="https://lynk.id/abumuttaqin/87m23xdl2rqj" target="_blank" rel="noopener"><span>Ambil Excel + panduannya<small>File Excel + PDF cara pakai · gratis</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></div></section><section class="card" id="peta">
+ <div class="grid2"><section class="card" id="peta">
   <span class="tag bonus">GRATIS</span>
   <h2>Peta Hafalan TWK</h2><p>Rangkuman hafalan TWK dalam bentuk peta, lengkap dengan trik cepat ingat.</p>
-  <div class="btns"><a class="btn ghost" href="https://lynk.id/abumuttaqin/k01g00m1dj1g" target="_blank" rel="noopener"><span>Ambil Peta Hafalan TWK<small>PDF · gratis</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></div></section>
- <h2 class="sec-h" id="produk">Segera hadir</h2>
- <section class="card" id="ebook">
-  <span class="tag soon">SEGERA HADIR</span><h2>Ebook SKD Tanpa Drama Edisi 2026</h2><p>Belajar TWK, TIU, dan TKP dari nol dengan bahasa santai. Ditulis PNS yang ikut seleksi CPNS 2021 dan diangkat CPNS 2022.</p><ul class="list"><li>Materi aturan CPNS 2026, termasuk penalaran induktif, matriks, dan Bahasa Indonesia</li><li>Mind map dan trik menghafal TWK</li><li>Latihan soal + pembahasan, jadwal belajar sambil kerja/kuliah</li></ul><div class="beda"><h3>Bedanya dari ebook CPNS pasaran</h3><ul><li><b>Aturan 2026 dicek dari dokumen aslinya</b><span>Passing grade dan aturan main diambil dari KepmenPANRB 674/2026 dan PermenPANRB 18/2026, sumbernya ditulis.</span></li><li><b>Bukan tumpukan ribuan soal</b><span>Tiap pembahasan ada cara dasar, cara cepat, dan jebakannya. Ada Peta Tambal biar tryout gratis mana pun jadi rencana belajar.</span></li><li><b>Mulai dari pilih formasi</b><span>Ada bab milih formasi (tabel Excel atau web Cari Formasi) dan jadwal versi sambil kerja/kuliah.</span></li></ul></div>
-  <div class="btns"><a class="btn navy" href="https://forms.gle/vBMNWovmTqCLK2DC7" target="_blank" rel="noopener"><span>Kabari aku pas rilis<small>Isi form 1 menit · belum dijual</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></a></div></section><section class="card" id="pro">
-  <span class="tag soon">SEGERA HADIR</span><h2>Formasi Pro</h2><p>Fitur tambahan di web Cari Formasi supaya kamu nggak salah pilih formasi.</p><div class="beda"><h3>Bedanya dari web cari formasi lain</h3><ul><li><b>Disaring untukmu, bukan cuma daftar</b><span>Web cari formasi umumnya menampilkan semua formasi. Pro mencoret yang belum bisa kamu lamar, lengkap dengan alasannya.</span></li><li><b>Saran keputusan, bukan urutan angka</b><span>Hasilnya 3 pilihan berlapis (Incaran, Seimbang, Aman) dengan alasan di tiap pilihan.</span></li><li><b>Langsung nyambung ke persiapan SKB</b><span>Formasi pilihanmu dapat checklist materi SKB (acuan resmi 2024) dan rencana daftar.</span></li></ul></div>
-  <div class="btns"><a class="btn navy" href="https://forms.gle/vBMNWovmTqCLK2DC7" target="_blank" rel="noopener"><span>Kabari aku pas rilis<small>Isi form 1 menit · belum dijual</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></a></div></section><section class="card" id="paket">
-  <span class="tag soon">SEGERA HADIR</span><h2>Paket Lengkap: Ebook + Formasi Pro</h2><p>Buat yang mau sekalian: pilih formasi dengan Formasi Pro, lalu belajar SKD sampai hari tes pakai ebook.</p><ul class="list"><li>Ebook SKD Tanpa Drama Edisi 2026</li><li>Akses Formasi Pro di web Cari Formasi</li></ul><div class="bonus"><h3>🎁 Bonus khusus paket</h3><ul><li>Puluhan file latihan soal SKD</li><li>Puluhan paket simulasi &amp; tryout CPNS</li></ul></div><div class="beda"><h3>Kenapa paket?</h3><ul><li><b>Satu alur, bukan dua barang terpisah</b><span>Bab 1 ebook langsung menyambung ke web Cari Formasi dan Formasi Pro.</span></li><li><b>Kepakai dua kali</b><span>Pro membantu sampai pendaftaran tutup, ebook menemanimu belajar sampai hari SKD.</span></li></ul></div>
-  <div class="btns"><a class="btn navy" href="https://forms.gle/vBMNWovmTqCLK2DC7" target="_blank" rel="noopener"><span>Kabari aku pas rilis<small>Isi form 1 menit · belum dijual</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></a></div></section>
+  <div class="btns"><a class="btn ghost" href="https://lynk.id/abumuttaqin/k01g00m1dj1g" target="_blank" rel="noopener"><span>Ambil Peta Hafalan TWK<small>PDF · gratis</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></div></section><section class="card" id="excel">
+  <span class="tag bonus">GRATIS · VERSI MANUAL</span>
+  <h2>Excel Strategi Pilih Formasi</h2><p>Versi manual untuk yang suka mencatat sendiri di laptop: tulis formasi yang cocok sama ijazahmu, jawab 3 pertanyaan, lalu Excel nyoret yang belum pas dan kasih peringkat.</p><p class="note warn">Datanya tidak diperbarui otomatis. Untuk data formasi terbaru, pakai web Cari Formasi.</p>
+  <div class="btns"><a class="btn ghost" href="https://lynk.id/abumuttaqin/87m23xdl2rqj" target="_blank" rel="noopener"><span>Ambil Excel + panduannya<small>File Excel + PDF cara pakai · gratis</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></div></section></div>
+ <div class="grid2 end"><section class="card faq" id="faq">
+  <h2>Pertanyaan yang sering ditanya</h2>
+  <details><summary>Setelah bayar, kapan bisa masuk Formasi Pro?</summary><p>Biasanya beberapa menit setelah pembayaran berhasil. Buka asnmotion.my.id/cek-formasi → Langkah 4 → isi email yang kamu pakai saat bayar → Masuk Pro.</p></details><details><summary>Muncul &quot;email belum terdaftar&quot;, padahal sudah bayar?</summary><p>Pastikan ejaannya persis sama dengan email saat bayar (huruf besar/kecil tidak masalah). Tunggu 5–10 menit lalu coba lagi. Masih gagal? DM @asn.motion, kirim email + ID transaksi lynk.id, aksesmu aku aktifkan manual.</p></details><details><summary>Salah ketik email waktu bayar?</summary><p>Tenang, uangmu nggak hilang. DM @asn.motion dengan bukti bayar (ID transaksi lynk.id) dan email yang benar, aksesnya aku pindahkan.</p></details><details><summary>Formasi Pro bisa dipakai di berapa perangkat?</summary><p>2 perangkat atau browser. Ganti HP atau browser dan muncul &quot;sudah dipakai di 2 perangkat&quot;? DM @asn.motion, perangkat lamamu aku reset.</p></details><details><summary>Aku sudah submit formasi di SSCASN. Masih perlu Formasi Pro?</summary><p>Jujur: Formasi Pro paling berguna sebelum kamu submit, karena fungsinya membantu memilih formasi. Kalau sudah submit, yang masih kepakai tinggal checklist materi SKB. Untuk belajar SKD, ebook lebih tepat.</p></details><details><summary>Radar minat kok belum ada angkanya?</summary><p>Radar baru menampilkan angka setelah ada minimal 30 pengguna Pro aktif, supaya angkanya tidak menyesatkan. Formasi yang kamu simpan sekarang tetap ikut terhitung begitu radar aktif.</p></details><details><summary>Ebook dikirim lewat mana dan formatnya apa?</summary><p>PDF, bisa dibuka di HP. Link unduhannya muncul di halaman lynk.id setelah bayar dan dikirim ke emailmu. Buku Saku ikut di dalamnya.</p></details><details><summary>Boleh membagikan ebook ke teman?</summary><p>Ebook berlisensi pribadi untuk pembeli. Mohon tidak disebar atau dijual ulang. Kalau temanmu terbantu, ajak beli sendiri ya, itu yang bikin aku bisa terus update materinya.</p></details><details><summary>Apakah dijamin lolos?</summary><p>Tidak. Semua alat dan materi di sini membantu persiapan supaya lebih terarah. Kelulusan tetap ditentukan hasil tesmu dan keputusan resmi BKN.</p></details>
+ </section>
  <section class="card">
   <h2>Tanggal yang wajib kamu ingat</h2>
   <div class="dates"><div class="date"><small>Pendaftaran tutup</small><b>21 Des 2026</b></div>
    <div class="date"><small>Tes SKD</small><b>2–21 Feb 2027</b></div></div>
   <span class="src">Sumber: Surat BKN No. 7758/B-KS.04.01/SD/K/2026. Cek selalu sscasn.bkn.go.id.</span>
- </section>
+ </section></div>
  <footer>
   <a class="follow" href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">Follow @asn.motion</a>
   <span>Semua alat dan materi di sini membantu persiapan, bukan jaminan lolos. Keputusan akhir selalu ikut pengumuman resmi BKN dan instansi.</span>
  </footer>
 </main>
+<script>
+(function(){ if (Date.now() > Date.parse("2026-12-07T23:59:59+07:00")) {
+  document.querySelectorAll("[data-promo]").forEach(function(x){ x.hidden = true; });
+  document.querySelectorAll("[data-after]").forEach(function(x){ x.hidden = false; }); } })();
+</script>
 </body></html>
