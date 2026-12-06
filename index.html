@@ -253,4 +253,21 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
   document.querySelectorAll("[data-promo]").forEach(function(x){ x.hidden = true; });
   document.querySelectorAll("[data-after]").forEach(function(x){ x.hidden = false; }); } })();
 </script>
+<script>
+(function(){
+  var API="https://formasi-pro.asnmotion.workers.dev", M={"cek-formasi": "web", "87m23xdl2rqj": "excel", "k01g00m1dj1g": "peta", "vBMNWovmTqCLK2DC7": "form", "eem9060ppoy2": "paket", "xvjp90l2p7lp": "pro", "qkm74wx2w51j": "ebook"};
+  var ig=/Instagram/i.test(navigator.userAgent);
+  function send(k){ try{ fetch(API+"/api/hit",{method:"POST",mode:"no-cors",keepalive:true,body:JSON.stringify({k:k})}).catch(function(){}); }catch(e){} }
+  var v="landing_view"+(ig?"_ig":"");
+  try{ if(!sessionStorage.getItem("hit-v")){ sessionStorage.setItem("hit-v","1"); send(v); } }catch(e){ send(v); }
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href]"); if(!a) return;
+    var h=a.href, k=null;
+    if(/lynk\.id/i.test(h)){ var s=h.split("?")[0].replace(/\/$/,"").split("/").pop(); k="klik_"+(M[s]||s.slice(0,20)); }
+    else if(/cek-formasi/i.test(h)) k="klik_web";
+    else if(/instagram\.com/i.test(h)) k="klik_ig";
+    if(k) send("landing_"+k);
+  },true);
+})();
+</script>
 </body></html>
