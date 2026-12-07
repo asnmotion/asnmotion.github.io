@@ -268,6 +268,9 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
     else if(/instagram\.com/i.test(h)) k="klik_ig";
     if(k) send("landing_"+k);
   },true);
+  // setelah landing selesai dimuat, unduh duluan halaman & data web Cari Formasi (75% pengunjung lanjut ke sana)
+  addEventListener("load",function(){ setTimeout(function(){ ["/cek-formasi/","/cek-formasi/data-formasi.json"].forEach(function(u,i){
+    var l=document.createElement("link"); l.rel="prefetch"; l.href=u; if(i) { l.as="fetch"; l.crossOrigin="anonymous"; } document.head.appendChild(l); }); },1200); });
 })();
 </script>
 </body></html>
