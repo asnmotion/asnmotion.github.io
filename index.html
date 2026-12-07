@@ -258,7 +258,8 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
   var API="https://formasi-pro.asnmotion.workers.dev", M={"cek-formasi": "web", "87m23xdl2rqj": "excel", "k01g00m1dj1g": "peta", "vBMNWovmTqCLK2DC7": "form", "eem9060ppoy2": "paket", "xvjp90l2p7lp": "pro", "qkm74wx2w51j": "ebook"};
   var ig=/Instagram/i.test(navigator.userAgent);
   function send(k){ try{ fetch(API+"/api/hit",{method:"POST",mode:"no-cors",keepalive:true,body:JSON.stringify({k:k})}).catch(function(){}); }catch(e){} }
-  var v="landing_view"+(ig?"_ig":"");
+  var ads=/utm_source=meta/i.test(location.search), fb=/FBAN|FBAV|FB_IAB/i.test(navigator.userAgent);
+  var v="landing_view"+(ads?"_ads":ig?"_ig":fb?"_fb":"");
   try{ if(!sessionStorage.getItem("hit-v")){ sessionStorage.setItem("hit-v","1"); send(v); } }catch(e){ send(v); }
   document.addEventListener("click",function(e){
     var a=e.target.closest&&e.target.closest("a[href]"); if(!a) return;
