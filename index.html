@@ -173,6 +173,20 @@ footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--
 .t-d{display:none}
 @media (min-width:900px){.prod .card.has-img .t-m{display:none} .prod .card.has-img .t-d{display:flex;margin-top:14px}}
 
+.tbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:2px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.tbar .wrap{display:flex;align-items:center;gap:6px;min-height:56px}
+.tbar .brand{display:flex;align-items:center;gap:7px;text-decoration:none;font-weight:800;font-size:15px;color:var(--ink);margin-right:auto;flex:none}
+.tbar .brand img{width:30px;height:30px;border-radius:9px;display:block}
+.tbar nav{display:flex;gap:2px}
+.tbar nav a{font-weight:700;font-size:13.5px;color:var(--ink-2);text-decoration:none;padding:8px 8px;border-radius:10px;min-height:40px;display:flex;align-items:center;white-space:nowrap}
+.tbar nav a:hover{background:var(--card-2);color:var(--ink)}
+.tbar .tcta{flex:none;background:var(--orange);color:var(--ink);font-weight:800;font-size:13.5px;text-decoration:none;padding:8px 13px;border-radius:12px;box-shadow:0 3px 0 var(--orange-d);min-height:40px;display:flex;align-items:center;white-space:nowrap;margin-left:2px}
+.tbar a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (max-width:420px){.tbar .brand span{display:none}.tbar nav a{padding:8px 6px;font-size:13px}.tbar .tcta{padding:8px 10px;font-size:13px}}
+@media (max-width:380px){.tbar nav a.opt2{display:none}}
+.hero{margin-top:0!important;padding-top:16px!important}
+.top{justify-content:flex-end!important}
+[id]{scroll-margin-top:76px}
 html:not([data-fase="skd"]) .v-skd{display:none!important}
 html[data-fase="skd"] .v-formasi{display:none!important}
 .jnav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px -6px;padding:2px 16px 6px}
@@ -245,9 +259,16 @@ html[data-fase="skd"] .webs #tryout{order:-1}
 
 </style>
 </head><body>
+<div class="tbar"><div class="wrap">
+ <a class="brand" href="#" aria-label="asn.motion, ke atas"><img src="favicon.svg" alt="" width="30" height="30"><span>asn.motion</span></a>
+ <nav aria-label="Menu utama" class="v-formasi"><a href="https://asnmotion.my.id/cek-formasi/">Cari Formasi</a><a href="https://asnmotion.my.id/tryout/">Tryout</a><a class="opt2" href="#pilih">Produk</a></nav>
+ <nav aria-label="Menu utama" class="v-skd"><a href="#pilih">Produk</a><a href="#hafalan">Hafalan</a><a class="opt2" href="https://asnmotion.my.id/cek-formasi/">Formasi</a></nav>
+ <a class="tcta v-formasi" href="#pro">Formasi Pro</a>
+ <a class="tcta v-skd" href="https://asnmotion.my.id/tryout/">Tryout gratis</a>
+</div></div>
 <header class="hero">
  <div class="wrap">
-  <div class="top"><a class="handle" href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">@asn.motion</a><span class="free" data-count>SKD 2–21 Feb 2027</span></div>
+  <div class="top"><span class="free" data-count>SKD 2–21 Feb 2027</span></div>
   <div class="hero-in">
    <div class="v-formasi"><h1>Web cari dan sortir formasi <span>sesuai jurusanmu</span></h1>
     <p>Formasi CPNS 2026, gratis tanpa login. Dibuat Mail, PNS yang lolos CPNS 2021. Ada juga ebook, planner, dan wallpaper hafalan SKD.</p>
@@ -287,7 +308,6 @@ html[data-fase="skd"] .webs #tryout{order:-1}
  </svg>
 </header>
 <main class="wrap">
- <nav class="jnav" aria-label="Lompat ke bagian"><a href="#pilih">Produk</a><a href="#hafalan">Hafalan hari ini</a><a href="#tryout">Tryout gratis</a><a href="#gratis">Gratis</a><a href="#faq">Tanya jawab</a></nav>
  <section class="pick" id="pilih" aria-label="Pilih produk">
   <h2 class="sec-h">Pilih sesuai kebutuhanmu</h2>
   <div class="pick-grid"><div class="opt hot" data-k="paket">
