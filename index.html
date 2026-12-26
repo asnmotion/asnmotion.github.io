@@ -1,471 +1,74 @@
 <!doctype html>
-<html lang="id" data-theme="light" data-fase="skd"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bekal CPNS 2026 · @asn.motion</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#F6A424">
-<meta name="color-scheme" content="light">
-<meta property="og:type" content="website"><meta property="og:site_name" content="asn.motion"><meta property="og:title" content="Bekal SKD CPNS 2026 tanpa drama · @asn.motion"><meta property="og:description" content="Tryout gratis 110 soal, ebook SKD Tanpa Drama, planner 30 hari, dan wallpaper hafalan. Dari Mail, PNS yang lolos CPNS 2021."><meta property="og:image" content="https://asnmotion.my.id/img/og-hub.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://asnmotion.my.id/"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://asnmotion.my.id/">
-<meta name="description" content="Persiapan SKD CPNS 2026 dari @asn.motion: tryout gratis 110 soal, ebook SKD Tanpa Drama, planner 30 hari, wallpaper hafalan, dan web Cari Formasi.">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('fase');var f=(q==='skd'||q==='formasi')?q:(Date.now()>Date.parse('2026-12-21T23:59:59+07:00')?'skd':'formasi');document.documentElement.setAttribute('data-fase',f);}catch(e){}})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap">
-<style>
-/* Layout: satu kolom sempit seperti kartu story, langit gurun di atas, kartu krem bertumpuk (gaya @asn.motion) */
-:root{
-  --sky-1:#6CBEEC; --sky-2:#D6E8F0; --sand-1:#E8C48E; --sand-2:#D9B67F;
-  --bg:#F2E5CA; --card:#FDF6EB; --card-2:#F2E5CA; --line:#DEC69E; --shadow:#C9A876;
-  --ink:#3A2A1C; --ink-2:#5E4A36; --muted:#85603A;
-  --orange:#F6A424; --orange-d:#C9801A; --navy:#24446E; --green:#349648;
-  --mint:#D0ECCC; --pink:#FAD6D4; --red:#D63A34; --gold:#FBE08E;
-  --on-dark:#FDF6EB; --chip:#3A2A1C; --hero-ink:#2E251B;
-  --font:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --sky-1:#1B2D4A; --sky-2:#3A3550; --sand-1:#6B5236; --sand-2:#584330;
-  --bg:#1F1912; --card:#2B231A; --card-2:#382D21; --line:#54432F; --shadow:#120E0A;
-  --ink:#F5EBDB; --ink-2:#D9C8B0; --muted:#C9A876;
-  --mint:#21402A; --pink:#4A2422; --gold:#FBE08E; --chip:#120E0A; --hero-ink:#F5EBDB; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --sky-1:#1B2D4A; --sky-2:#3A3550; --sand-1:#6B5236; --sand-2:#584330;
-  --bg:#1F1912; --card:#2B231A; --card-2:#382D21; --line:#54432F; --shadow:#120E0A;
-  --ink:#F5EBDB; --ink-2:#D9C8B0; --muted:#C9A876;
-  --mint:#21402A; --pink:#4A2422; --gold:#FBE08E; --chip:#120E0A; --hero-ink:#F5EBDB; color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-weight:500;font-size:16px;line-height:1.55}
-b,strong{font-weight:700}
-a{color:inherit}
-.hero{position:relative;overflow:hidden;background:linear-gradient(var(--sky-1),var(--sky-2));
-  margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px)}
-.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.handle{background:rgba(46,37,27,.85);color:#fff;font-weight:700;font-size:15px;padding:6px 16px;border-radius:40px;text-decoration:none}
-.free{background:var(--red);color:#fff;font-weight:800;font-size:12px;letter-spacing:2px;padding:6px 14px;border-radius:40px}
-.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1fr 120px;gap:8px;align-items:end;padding-block:22px 0}
-.hero h1{margin:0;font-weight:800;font-size:clamp(28px,7.6vw,40px);line-height:1.12;color:var(--hero-ink);text-wrap:balance}
-.hero h1 span{background:var(--orange);color:#fff;padding:0 10px;border-radius:12px;box-shadow:0 5px 0 var(--orange-d);display:inline-block;margin-top:6px}
-.hero p{margin:14px 0 0;font-size:15px;color:var(--hero-ink);max-width:34ch}
-.mail{width:120px;height:auto;aspect-ratio:420/470;justify-self:end;margin-bottom:-6px}
-.dunes{display:block;width:100%;height:70px;margin-top:-30px;position:relative;z-index:1}
-.dunes .d1{fill:var(--sand-1)} .dunes .d2{fill:var(--bg)}
-main.wrap{display:flex;flex-direction:column;gap:22px;padding-block:6px 40px}
-.jump{display:flex;gap:8px;flex-wrap:wrap}
-.jump a{flex:1 1 140px;min-width:0;display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px 12px;text-decoration:none;font-weight:700;font-size:14px;line-height:1.25}
-.jump i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#3A2A1C;display:grid;place-items:center;font-weight:800;font-size:14px}
-.card{background:var(--card);border:3px solid var(--line);border-radius:26px;box-shadow:0 10px 0 var(--shadow);padding:22px 20px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:16px}
-.card.main{border-color:var(--orange)}
-.tag{align-self:flex-start;font-weight:800;font-size:12px;letter-spacing:2px;padding:5px 12px;border-radius:10px;background:var(--orange);color:#3A2A1C}
-.tag.bonus{background:var(--green);color:#fff} .tag.soon{background:var(--navy);color:#fff}
-.card h2{margin:0;font-weight:800;font-size:24px;line-height:1.2;text-wrap:balance}
-.card p{margin:0;color:var(--ink-2)}
-.btns{display:flex;flex-direction:column;gap:10px}
-.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;font-weight:700;font-size:16px;padding:14px 18px;border-radius:16px;border:3px solid transparent;transition:transform .12s}
-.btn small{display:block;font-weight:500;font-size:12.5px;opacity:.85}
-.btn svg{flex:none;width:22px;height:22px}
-.btn.primary{background:var(--orange);color:#2E251B;box-shadow:0 5px 0 var(--orange-d)}
-.btn.ghost{background:var(--card-2);color:var(--ink);border-color:var(--line)}
-.btn.navy{background:var(--navy);color:#fff;box-shadow:0 5px 0 #162C4A}
-.btn:hover{transform:translateY(-2px)} .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.btn.off{pointer-events:none;opacity:.55;box-shadow:none}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.steps li{background:var(--card-2);border-radius:14px;padding:10px 12px;font-size:13.5px;line-height:1.35;display:flex;gap:8px;min-width:0}
-.steps li>b{flex:none;width:22px;height:22px;border-radius:50%;background:var(--chip);color:var(--gold);display:grid;place-items:center;font-size:12px}
-.note{font-size:13.5px;line-height:1.45;background:var(--mint);border-radius:14px;padding:10px 14px;color:var(--ink)}
-.note.warn{background:var(--pink)}
-.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
-.list li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
-.list li::before{content:"";flex:none;width:10px;height:10px;margin-top:8px;border-radius:3px;background:var(--orange);transform:rotate(45deg)}
-.dates{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.date{background:var(--card-2);border-radius:16px;padding:12px 14px}
-.date small{display:block;font-size:12px;font-weight:700;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
-.date b{display:block;font-size:17px;line-height:1.3;font-variant-numeric:tabular-nums}
-.src{font-size:12px;color:var(--muted)}
-.scam{display:flex;gap:12px;align-items:flex-start;background:var(--pink);border-radius:20px;padding:16px}
-.scam svg{flex:none;width:28px;height:28px}
-.scam p{margin:0;font-size:14px;line-height:1.45}
-footer{text-align:center;font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:10px;align-items:center}
-footer .follow{font-weight:700;font-size:15px;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:40px;padding:8px 20px;text-decoration:none}
-@media (max-width:380px){.steps{grid-template-columns:1fr}.hero-in{grid-template-columns:1fr 90px}.mail{width:90px}}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Materi SKD CPNS 2026 pakai bahasa bayi · @asn.motion</title><meta name="description" content="Belajar TWK, TIU, dan TKP pakai bahasa yang gampang dipahami. Coba 10 soal tanpa daftar, lalu lihat subtes mana yang perlu ditambal."><link rel="canonical" href="https://asnmotion.my.id/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#7CC8F2"><meta name="color-scheme" content="light">
+<meta property="og:type" content="website"><meta property="og:site_name" content="asn.motion"><meta property="og:title" content="Materi SKD CPNS 2026 pakai bahasa bayi · @asn.motion"><meta property="og:description" content="Belajar TWK, TIU, dan TKP pakai bahasa yang gampang dipahami. Coba 10 soal tanpa daftar, lalu lihat subtes mana yang perlu ditambal."><meta property="og:image" content="https://asnmotion.my.id/img/og-hub.jpg"><meta property="og:url" content="https://asnmotion.my.id/"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/font/P800.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(/font/P500.woff2) format('woff2')}@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(/font/P600.woff2) format('woff2')}@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(/font/P700.woff2) format('woff2')}@font-face{font-family:Poppins;font-weight:800;font-display:swap;src:url(/font/P800.woff2) format('woff2')}
+:root{--ink:#2B2118;--soft:#5A4936;--sky:#7CC8F2;--sun:#FFC93C;--sand:#F0D9A8;--sand2:#D9BC80;--cream:#FFF8EA;--blue:#2F6FB0;--blued:#1F4E80;--track:#EFE7DA}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;font-weight:500;color:var(--ink);background:var(--cream);font-size:16px;line-height:1.5}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0}h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;border:0}a{color:inherit}img{max-width:100%}
+:focus-visible{outline:3px solid var(--blued);outline-offset:3px;border-radius:8px}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:64px;font-weight:700}.top a{text-decoration:none;min-height:44px;display:flex;align-items:center}.top nav{display:flex;gap:20px}.top nav a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;border-radius:22px;padding:8px 18px;font-weight:800;font-size:20px;line-height:1.25;text-decoration:none;text-align:center;transition:transform .12s}.btn:active{transform:scale(.98)}
+.dark{background:var(--ink);color:#fff}.sun{background:var(--sun);color:var(--ink)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}.seg button{min-height:46px;border-radius:14px;font-weight:700;font-size:15px;background:transparent;color:var(--soft);transition:background .18s}
+details{border-top:2px solid var(--sand2);padding:0}details:last-of-type{border-bottom:2px solid var(--sand2)}summary{cursor:pointer;font-weight:700;font-size:17px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:26px;font-weight:600;flex:none}details[open] summary:after{content:"–"}details p,details ul,details ol{padding-bottom:18px}
+footer{background:var(--ink);color:#F5E3BE;padding:32px 0 40px;font-size:14px}footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:16px;color:#fff}footer p{max-width:640px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-.sec-h{margin:8px 0 -6px;font-weight:800;font-size:15px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
-.price{font-weight:800;font-size:22px;color:var(--ink)!important}
-.price small{display:block;font-size:13px;font-weight:600;opacity:.75}
-.card .list{margin-top:-2px}
-.bonus{background:#FFF4CC;border:3px solid #F6A424;border-radius:18px;padding:14px 16px;box-shadow:0 5px 0 #E0B45A}
-.bonus h3{margin:0 0 8px;font-weight:800;font-size:15px;letter-spacing:.5px;color:#8A5A12;text-transform:uppercase}
-.bonus ul{margin:0;padding:0 0 0 2px;list-style:none;display:flex;flex-direction:column;gap:6px}
-.bonus li{position:relative;padding-left:26px;font-weight:700;font-size:15px;color:var(--ink)}
-.bonus li::before{content:"+";position:absolute;left:0;top:-1px;width:19px;height:19px;border-radius:6px;background:#F6A424;color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
-.beda{background:var(--card-2);border:2px dashed var(--line);border-radius:18px;padding:14px 16px}
-.beda h3{margin:0 0 8px;font-weight:800;font-size:14px;letter-spacing:.5px;color:var(--ink)}
-.beda ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-.beda li{position:relative;padding-left:30px;font-size:14px;line-height:1.45}
-.beda li::before{content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;font-size:12px;display:grid;place-items:center}
-.beda li b{display:block;color:var(--ink)}
-.beda li span{color:var(--ink-2)}
-.faq details{border-top:2px solid var(--line);padding:12px 2px}
-.faq details:first-of-type{border-top:0}
-.faq summary{cursor:pointer;font-weight:800;font-size:15px;color:var(--ink);list-style:none;position:relative;padding-right:28px;line-height:1.4}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:0;top:-2px;width:22px;height:22px;border-radius:7px;background:var(--orange);color:#fff;font-weight:800;display:grid;place-items:center}
-.faq details[open] summary::after{content:"–"}
-.faq details p{margin:8px 0 0;font-size:14px;line-height:1.55;color:var(--ink-2)}
-.promo{display:inline-block;margin-top:12px!important;background:#fff;color:#2E251B!important;font-size:13.5px!important;font-weight:600;padding:6px 12px;border-radius:12px;box-shadow:0 4px 0 rgba(46,37,27,.15)}
+.hero{background:var(--sky);position:relative;overflow:hidden}.scene{position:absolute;left:0;right:0;bottom:0;width:100%;height:330px}
+.hero .w{position:relative;padding-bottom:22px}.hero h1{font-size:clamp(27px,8.7vw,60px);line-height:1.08;margin:2px 0 14px}
+.kartu{background:#fff;border-radius:28px;padding:16px 18px 18px}.sub{gap:4px;margin-bottom:12px}.sub button[aria-pressed=true]{background:var(--ink);color:#fff}
+.gaya{background:var(--track);border-radius:18px;padding:5px;margin-bottom:14px}.gaya button[aria-pressed=true]{background:var(--sun);color:var(--ink)}.gaya #bBayi[aria-pressed=true]{background:var(--blue);color:#fff}
+.ist{font-weight:700;font-size:14px;color:var(--soft)}.isi{min-height:134px;margin-top:4px}.isi.buku{font-family:Georgia,serif;font-size:18px;line-height:1.5;color:#4B4238}.isi.bayi{font-weight:700;font-size:20px;line-height:1.33;color:var(--blued)}.isi.gerak{animation:naik .26s ease-out}
+@keyframes naik{from{transform:translateY(12px)}to{transform:none}}
+.mail{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin:16px 0 0}.mail p{font-weight:600;font-size:16px;line-height:1.4;max-width:210px;padding-bottom:14px}.hero .btn{margin-top:14px}.mail img{width:132px;height:auto;display:block}
+.formasi{background:#FFE9B0}.formasi a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:72px;font-weight:700;text-decoration:none;line-height:1.35}.formasi span:last-child{text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.jual{background:var(--sand);padding:44px 0 40px}.jual h2,.alat h2{font-size:clamp(29px,7.6vw,44px)}.jual .lead{margin:10px 0 20px;font-size:17px;max-width:520px}
+.bdl{background:var(--blue);color:#fff;border-radius:28px;padding:24px 22px;display:flex;flex-direction:column;gap:14px}.hb{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:800;font-size:27px}.bdl p{font-weight:600;font-size:17px;line-height:1.45}.bdl blockquote{font-weight:500;font-size:16px;line-height:1.45}.bdl cite{display:block;font-style:normal;font-size:14px;margin-top:4px}
+.sat{list-style:none;padding:0;margin-top:10px}.sat a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;font-weight:700;font-size:17px;text-decoration:none;border-bottom:2px solid var(--sand2)}.sat li:last-child a{border:0}
+.alat{padding:44px 0 48px}.alat ul{list-style:none;padding:0;margin-top:12px}.alat li a{display:flex;flex-direction:column;justify-content:center;min-height:80px;padding:12px 0;text-decoration:none;border-bottom:2px solid #E6D6B4}.alat li:last-child a{border:0}.alat b{font-weight:700;font-size:19px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.alat small{font-size:15px;color:var(--soft);line-height:1.4}
+.tgl{background:var(--sun);padding:32px 0 36px}.tgl dl{margin:0;display:grid;gap:14px}.tgl dt{font-weight:600}.tgl dd{margin:0;font-weight:800;font-size:26px;line-height:1.15}.tgl p{font-size:14px;margin-top:18px}
+@media(min-width:860px){.hero .g{display:grid;grid-template-columns:1fr 440px;column-gap:56px;grid-template-rows:auto 1fr;align-items:start;padding:28px 0 36px}.hero h1{grid-column:1;margin-top:24px;font-size:52px}.kartu{grid-column:2;grid-row:1/4}.mail{grid-column:1;justify-content:flex-start;gap:24px;margin:24px 0 0}.mail img{width:170px;order:-1}.hero .btn{grid-column:1;max-width:420px;width:100%}.jual .g{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}.sat{margin-top:0}.tgl dl{grid-template-columns:repeat(3,auto);justify-content:space-between}.alat ul{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}}
 [hidden]{display:none!important}
-.price s{font-size:15px;font-weight:600;opacity:.55;margin-left:6px}
-.pick{display:flex;flex-direction:column;gap:12px}
-.pick .sec-h{margin:0}
-.pick-grid{display:grid;grid-template-columns:1fr;gap:12px}
-.opt{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-areas:"who pp" "what what" "go go" "info info";gap:4px 12px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:3px solid var(--line);border-radius:22px;padding:16px 16px 14px;box-shadow:0 7px 0 var(--shadow);transition:transform .12s}
-.opt .go:hover{transform:translateY(-1px)} .opt a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.opt.hot{border-color:var(--orange);background:#FFF4DC;padding-top:24px}
-.opt .badge{position:absolute;left:14px;top:-12px;background:var(--red);color:#fff;font-weight:800;font-size:11.5px;letter-spacing:1.5px;padding:4px 10px;border-radius:9px}
-.opt .who{grid-area:who;font-weight:800;font-size:18px;line-height:1.25}
-.opt .what{grid-area:what;font-size:14px;color:var(--ink-2);line-height:1.4}
-.opt .pp{grid-area:pp;text-align:right;white-space:nowrap}
-.opt .pp strong{font-weight:800;font-size:19px}
-.opt .pp s{font-size:13px;opacity:.55;margin-right:4px}
-.opt .info{grid-area:info;justify-self:center;font-size:13.5px;font-weight:700;color:var(--ink-2);padding:8px 10px 0;min-height:32px}
-.opt .go{grid-area:go;margin-top:8px;text-decoration:none;color:inherit;display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:15px;background:var(--card-2);border-radius:14px;padding:10px 14px}
-.opt.hot .go{background:var(--orange);color:#2E251B;box-shadow:0 4px 0 var(--orange-d)}
-.opt .go svg{width:20px;height:20px;flex:none}
-.pick .more{margin:0;text-align:center;font-size:13.5px;color:var(--muted)}
-.pick .more a{color:var(--ink-2);font-weight:700}
-.grid2{display:flex;flex-direction:column;gap:22px}
-@media (min-width:900px){
- .wrap{max-width:1040px}
- .hero-in{grid-template-columns:1fr 170px} .hero .mail{width:170px} .hero p{max-width:52ch}
- .pick-grid{grid-template-columns:repeat(3,1fr);align-items:stretch}
- .opt{grid-template-columns:1fr;grid-template-areas:"who" "what" "pp" "go" "info";align-content:start}
- .opt .pp{text-align:left} .opt .go{align-self:end}
- .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
- .grid2.prod > .card.main{grid-column:1 / -1}
- .grid2.end{grid-template-columns:3fr 2fr}
-}
-.hcta{display:flex;flex-direction:column;align-items:stretch;gap:4px;margin-top:6px;position:relative;z-index:2} .hcta .promo{align-self:flex-start;margin-top:4px!important}
-.hbtn{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#3A2A1C;color:#fff;text-decoration:none;font-weight:800;font-size:21px;padding:20px 22px;border-radius:20px;box-shadow:0 5px 0 #1E150C;min-height:48px}
-.hbtn svg{width:26px;height:26px}
-.hlink{align-self:center;font-size:14px;font-weight:700;color:#2E251B;padding:8px 2px;min-height:36px}
-@media (min-width:900px){.hcta{flex-direction:row;align-items:center;gap:18px} .hbtn{min-width:380px}}
-.prod{display:flex;flex-direction:column;gap:22px}
-.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:-6px -6px 4px;border-radius:18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.gal::-webkit-scrollbar{display:none}
-.gal img{flex:0 0 100%;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;scroll-snap-align:center;border-radius:16px;background:#F3E4C7;display:block}
-.gal-h{margin:0 0 8px!important;font-size:12.5px!important;font-weight:700;color:var(--muted)!important;text-align:right}
-@media (min-width:900px){
- .prod .card.has-img{display:block;display:flow-root;padding-left:440px;position:relative;min-height:460px}
- .prod .card.has-img > *{margin-top:0;margin-bottom:14px}
- .prod .card.has-img > .galw{position:absolute;left:28px;top:28px;width:384px}
- .prod .card.has-img .gal{margin:0}
-}
-.testi{margin:0;display:flex;flex-direction:column;gap:8px}
-.testi figcaption{font-size:12.5px;font-weight:800;letter-spacing:.5px;color:var(--muted)}
-.testi blockquote{margin:0;background:#FFF;border:2px solid var(--line);border-radius:18px 18px 18px 4px;padding:12px 16px;box-shadow:0 3px 0 rgba(58,42,28,.08)}
-.testi blockquote p{margin:0!important;font-size:15.5px!important;line-height:1.45;font-weight:600;color:var(--ink)!important}
-.testi cite{display:block;margin-top:6px;font-style:normal;font-size:12.5px;color:var(--muted)}
-.testi .tl{display:flex;flex-direction:column;gap:8px}
-.testi.many .tl{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -6px;padding:0 6px 6px}
-.testi.many .tl::-webkit-scrollbar{display:none}
-.testi.many blockquote{flex:0 0 84%;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:space-between}
-.testi .tn{float:right;font-weight:700;letter-spacing:0}
-@media (min-width:900px){.testi.many .tl{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible} .testi .tn{display:none}}
-.t-d{display:none}
-@media (min-width:900px){.prod .card.has-img .t-m{display:none} .prod .card.has-img .t-d{display:flex;margin-top:14px}}
+</style></head>
+<body>
+<header class="hero"><svg class="scene" viewBox="0 0 390 330" preserveAspectRatio="none" aria-hidden="true"><path d="M0 116L92 26L168 98L262 6L390 118V330H0Z" fill="#E39A6A"/><path d="M92 26L168 98L120 146L60 106Z" fill="#CF8252"/><path d="M262 6L390 118L300 166L230 96Z" fill="#CF8252"/><path d="M0 146L130 128L250 152L390 126V330H0Z" fill="#F0D9A8"/><path d="M0 206L150 166L240 226L110 286Z" fill="#E6CB93"/></svg>
+<div class="w"><div class="top"><a href="/">@asn.motion</a><nav aria-label="Menu utama"><a href="/tryout/">Tryout</a><a href="/bundle/">Ebook</a></nav></div>
+<div class="g"><h1>Materi SKD,<br>pakai bahasa bayi.</h1>
+<section class="kartu" aria-label="Contoh bahasa buku dan bahasa bayi">
+<div class="seg sub" id="sub"><button aria-pressed="true">TWK</button><button aria-pressed="false">TIU</button><button aria-pressed="false">TKP</button></div>
+<div class="seg gaya"><button id="bBuku" aria-pressed="false">Bahasa buku</button><button id="bBayi" aria-pressed="true">Bahasa bayi</button></div>
+<p class="ist" id="ist">Nilai instrumental</p><p class="isi bayi" id="isi" aria-live="polite">Nilai dasar itu resep. Nilai instrumental itu cara masaknya: boleh disesuaikan, asal resepnya tetap.</p></section>
+<a class="btn dark" href="/tryout/#mulai">Coba 10 soal, tanpa daftar</a>
+<div class="mail"><p>Aku Mail, PNS yang lolos CPNS 2021. Nilai SKD-ku 446.</p><img src="/img/mail-wave.webp" width="420" height="470" alt="Mail melambaikan tangan"></div></div></div></header>
+<div class="formasi" id="web"><div class="w"><a href="/cek-formasi/"><span>Belum daftar? Tutup Minggu 27 Des, 23.59 WIB.</span><span>Cari Formasi</span></a></div></div>
+<main><section class="jual" id="pilih"><div class="w"><h2>Lanjut sampai hari tes</h2><p class="lead">Semua materi di ebook punya kotak bahasa bayi seperti tadi.</p><div class="g">
+<div class="bdl"><div class="hb"><span>Bundle</span><span>Rp59.000</span></div><p>Ebook buat materinya, planner buat jadwalnya, wallpaper buat hafalannya.</p><blockquote>“Materinya mudah bangett dipahamii.”<cite>@fer***, pembeli ebook</cite></blockquote><a class="btn sun" href="/bundle/">Lihat isi Bundle</a></div>
+<ul class="sat"><li><a href="/bundle/#ebook"><span>Ebook saja</span><span>Rp49.000</span></a></li><li><a href="/bundle/#planner"><span>Planner saja</span><span>Rp15.000</span></a></li><li><a href="/bundle/#wallpaper"><span>Wallpaper saja</span><span>Rp10.000</span></a></li></ul></div></div></section>
+<section class="alat" id="gratis"><div class="w"><h2>Latihan yang bisa langsung dipakai</h2><ul>
+<li><a href="/belajar/"><b>Belajar 20 menit</b><small>Materi singkat pakai bahasa bayi, lalu tes ingatan.</small></a></li>
+<li><a href="/tryout/"><b>Tryout penuh</b><small>110 soal, 100 menit, dengan peringkat dan pembahasan.</small></a></li>
+<li><a href="https://lynk.id/asnmotion/g39n4307eryz" target="_blank" rel="noopener"><b>Peta Hafalan TWK</b><small>PDF rangkuman hafalan lewat lynk.id.</small></a></li>
+<li><a href="/cek-formasi/"><b>Cari Formasi</b><small>Lihat kuota, syarat, dan materi SKB formasimu.</small></a></li></ul></div></section>
+<section class="tgl" aria-label="Tanggal penting"><div class="w"><dl><div id="tDaftar"><dt>Pendaftaran tutup</dt><dd>27 Des 2026</dd></div><div><dt>Hasil administrasi</dt><dd>5–8 Jan 2027</dd></div><div><dt>Tes SKD</dt><dd>2–21 Feb 2027</dd></div></dl><p>Sumber: Surat Kepala BKN No. 9002/B-KS.04.01/SD/K/2026 dan No. 7758/B-KS.04.01/SD/K/2026. Cek selalu sscasn.bkn.go.id.</p></div></section></main>
+<footer><div class="w"><a href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">Instagram @asn.motion</a><p>Semua alat dan materi di sini membantu persiapan, bukan jaminan lolos. Keputusan akhir selalu ikut pengumuman resmi BKN dan instansi.</p></div></footer>
+<script>var API="https://formasi-pro.asnmotion.workers.dev";function hit(k){try{fetch(API+"/api/hit",{method:"POST",mode:"no-cors",keepalive:true,body:JSON.stringify({k:"landing_"+k})}).catch(function(){})}catch(e){}}
+var M={"27ey11exnnvv":"bundle","qkm74wx2w51j":"ebook","ko78jojzyrjy":"planner","q2y812xvd2q2":"wallpaper","g39n4307eryz":"peta","pgq3rgd9pvo8":"excel"};
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.href,k;if(/lynk\.id/.test(h)){var s=h.split(/[?#]/)[0].split("/").pop();k="klik_"+(M[s]||s.slice(0,20))}else if(/\/bundle\//.test(h)&&location.pathname.indexOf("/bundle")!==0)k="klik_produk";else if(/cek-formasi/.test(h))k="klik_web";else if(/\/tryout/.test(h))k="klik_tryout";else if(/\/belajar/.test(h))k="klik_belajar";else if(/instagram\.com/.test(h))k="klik_ig";if(k)hit(k)},true);
+function sekali(id,k){try{if(!sessionStorage.getItem(id)){sessionStorage.setItem(id,"1");hit(k)}}catch(e){hit(k)}}
 
-.tbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:2px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-.tbar .wrap{display:flex;align-items:center;gap:6px;min-height:56px}
-.tbar .brand{display:flex;align-items:center;gap:7px;text-decoration:none;font-weight:800;font-size:15px;color:var(--ink);margin-right:auto;flex:none}
-.tbar .brand img{width:30px;height:30px;border-radius:9px;display:block}
-.tbar nav{display:flex;gap:2px}
-.tbar nav a{font-weight:700;font-size:13.5px;color:var(--ink-2);text-decoration:none;padding:8px 8px;border-radius:10px;min-height:40px;display:flex;align-items:center;white-space:nowrap}
-.tbar nav a:hover{background:var(--card-2);color:var(--ink)}
-.tbar .tcta{flex:none;background:var(--orange);color:var(--ink);font-weight:800;font-size:13.5px;text-decoration:none;padding:8px 13px;border-radius:12px;box-shadow:0 3px 0 var(--orange-d);min-height:40px;display:flex;align-items:center;white-space:nowrap;margin-left:2px}
-.tbar a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-@media (max-width:420px){.tbar .brand span{display:none}.tbar nav a{padding:8px 6px;font-size:13px}.tbar .tcta{padding:8px 10px;font-size:13px}}
-@media (max-width:380px){.tbar nav a.opt2{display:none}}
-.hero{margin-top:0!important;padding-top:16px!important}
-.top{justify-content:flex-end!important}
-[id]{scroll-margin-top:76px}
-html:not([data-fase="skd"]) .v-skd{display:none!important}
-html[data-fase="skd"] .v-formasi{display:none!important}
-.jnav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px -6px;padding:2px 16px 6px}
-.jnav::-webkit-scrollbar{display:none}
-.jnav a{flex:none;font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;background:var(--card);border:2px solid var(--line);border-radius:40px;padding:8px 16px;min-height:42px;display:flex;align-items:center}
-.jnav a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.pick,.hafal,.freezone{scroll-margin-top:16px}
-.pick-grid{gap:14px}
-.opt{grid-template-columns:1fr auto;grid-template-areas:"who pp" "what what" "info go";gap:4px 12px;padding:16px 16px 14px}
-.opt .who{font-size:17px}
-.opt .go{grid-area:go;margin-top:6px;justify-self:end;gap:6px;padding:9px 16px;min-height:44px}
-.opt .go.off{opacity:.6;cursor:default}
-.opt .info{grid-area:info;justify-self:start;align-self:center;padding:6px 0 0;margin-top:6px}
-.opt .badge.new{background:#8B5CD6}
-.opt.hot{padding-top:24px}
-.pick-grid>[data-k="bundle"]{order:1}.pick-grid>[data-k="pro"]{order:2}.pick-grid>[data-k="ebook"]{order:3}.pick-grid>[data-k="planner"]{order:4}.pick-grid>[data-k="wallpaper"]{order:5}
-html[data-fase="skd"] .pick-grid>[data-k="ebook"]{order:2}html[data-fase="skd"] .pick-grid>[data-k="planner"]{order:3}html[data-fase="skd"] .pick-grid>[data-k="wallpaper"]{order:4}
-html[data-fase="skd"] .pick-grid>[data-k="pro"]{display:none}
-html[data-fase="skd"] .prod>[data-k="pro"],html[data-fase="skd"] #excel{display:none!important}
-.prod>[data-k="pro"]{order:1}.prod>[data-k="ebook"]{order:2}.prod>[data-k="bundle"]{order:3}.prod>[data-k="planner"]{order:4}.prod>[data-k="wallpaper"]{order:5}
-html[data-fase="skd"] .prod>[data-k="bundle"]{order:1}html[data-fase="skd"] .prod>[data-k="ebook"]{order:2}html[data-fase="skd"] .prod>[data-k="planner"]{order:3}html[data-fase="skd"] .prod>[data-k="wallpaper"]{order:4}html[data-fase="skd"] .prod>[data-k="pro"]{order:5}
-.tag.new{background:#8B5CD6;color:#fff}
-.trust{display:flex;flex-direction:column;gap:6px;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 14px;font-size:14px;line-height:1.4;margin-top:-6px}
-.trust b{color:var(--ink)}
-.srow .st .info,.bundle .info,.opt .info{display:inline-flex;align-items:center;min-height:36px;padding:6px 0}
-.faq summary{padding-top:6px!important;padding-bottom:6px!important;min-height:36px}
-.bundle .badge,.bl .bp.free{font-size:12px}
-.pp s,.price s{opacity:.8!important}
-.sub-h{margin:6px 0 -2px;font-weight:800;font-size:15px;color:var(--ink-2)}
-.bundle{position:relative;background:#FFF8E6;border:3px solid var(--orange);border-radius:24px;padding:26px 16px 16px;box-shadow:0 8px 0 var(--orange-d);display:flex;flex-direction:column;gap:10px}
-.bundle .badge{position:absolute;top:-13px;left:14px;background:var(--red);color:#fff;font-weight:800;font-size:11.5px;letter-spacing:1.2px;padding:5px 11px;border-radius:9px}
-.bh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.bh .who{font-size:20px;line-height:1.2}
-.bh .pp{font-weight:800;font-size:24px;white-space:nowrap}.bh .pp s{font-size:14px;font-weight:600;opacity:.55;margin-right:4px}
-.bsub{margin:-4px 0 0;font-size:14.5px;color:var(--ink-2)}
-.bl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;background:var(--card);border:2px solid var(--line);border-radius:16px}
-.bl li{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;padding:10px 12px;border-top:2px solid var(--line)}
-.bl li:first-child{border-top:0}
-.bl .bi{font-size:20px;text-align:center}
-.bl .bt b{display:block;font-size:15px;line-height:1.3}.bl .bt small{display:block;font-size:12.5px;line-height:1.35;color:var(--ink-2)}
-.bl .bp{font-weight:700;font-size:13px;color:var(--muted);white-space:nowrap}
-.bl .bp.free{background:#2A7A38;color:#fff;border-radius:8px;padding:3px 8px;font-size:11.5px;letter-spacing:1px}
-.bsave{margin:0;font-size:14px;background:var(--mint);border-radius:12px;padding:9px 12px;line-height:1.45}
-.bgo{display:flex;justify-content:center;align-items:center;gap:10px;background:var(--orange);color:var(--ink);font-weight:800;font-size:18px;text-decoration:none;border-radius:16px;padding:14px 18px;min-height:54px;box-shadow:0 5px 0 var(--orange-d)}
-.bgo svg{width:22px;height:22px}
-.bnote{text-align:center;font-size:12.5px;color:var(--ink-2)}
-.bundle .info{align-self:center;font-weight:700;font-size:14px;color:var(--ink-2)}
-.singles{display:flex;flex-direction:column;background:var(--card);border:3px solid var(--line);border-radius:22px;box-shadow:0 6px 0 var(--shadow)}
-.srow{display:grid;grid-template-columns:1fr auto;grid-template-areas:"st sp" "st go";gap:4px 12px;align-items:center;padding:14px 16px;border-top:2px solid var(--line)}
-.srow:first-child{border-top:0}
-.srow .st{grid-area:st}.srow .st b{display:block;font-size:16px}.srow .st small{display:block;font-size:13px;color:var(--ink-2);line-height:1.4}
-.srow .st .info{display:inline-block;font-size:12.5px;font-weight:700;color:var(--muted);margin-top:4px}
-.srow .sp{grid-area:sp;font-weight:800;font-size:16px;text-align:right}
-.srow .go{grid-area:go;display:flex;align-items:center;gap:6px;justify-self:end;background:var(--card-2);color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;border-radius:12px;padding:8px 14px;min-height:42px}
-.srow .go svg{width:18px;height:18px}
-.faq-pro{margin-top:6px;background:var(--card-2);border-radius:14px;padding:12px 14px!important;border-top:0!important}
-.faq-pro summary{font-size:14px!important}
-.faq-pro p{font-size:13.5px!important}
-.sbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#2E251B;color:#FDF6EB;border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:540px;margin:0 auto}
-.sbar[hidden]{display:none!important}
-.sbar b{display:block;font-size:15px}.sbar small{display:block;font-size:12px;opacity:.85}.sbar s{opacity:.6}
-.sbar a{display:flex;align-items:center;gap:6px;background:var(--orange);color:#2E251B;font-weight:800;text-decoration:none;border-radius:12px;padding:10px 16px;min-height:44px;flex:none}
-.sbar a svg{width:18px;height:18px}
-@media (min-width:900px){.sbar{display:none!important}.trust{flex-direction:row;justify-content:space-between}}
-.price s{font-size:16px;font-weight:600;opacity:.55;margin:0 6px 0 0}
-.more{border:2px dashed var(--line);border-radius:18px;background:var(--card-2)}
-.more summary{cursor:pointer;list-style:none;font-weight:800;font-size:15px;color:var(--ink);padding:10px 16px;min-height:46px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.more summary::-webkit-details-marker{display:none}
-.more summary::after{content:"+";flex:none;width:24px;height:24px;border-radius:8px;background:var(--orange);color:#fff;font-weight:800;display:grid;place-items:center}
-.more[open] summary::after{content:"–"}
-.more summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:14px}
-.more-in{display:flex;flex-direction:column;gap:14px;padding:0 14px 14px}
-.more .beda{background:var(--card)}
-.hafal{border-color:var(--hc);gap:10px}
-.hafal.twk{--hc:#E04646;--hcb:#FDECEC;--hct:#BF2F2F}
-.hafal.tiu{--hc:#3D8FD6;--hcb:#EAF3FC;--hct:#1D66A8}
-.hafal.tkp{--hc:#22A35A;--hcb:#E8F6EE;--hct:#167A3C}
-.hafal.all{--hc:#F6A424;--hcb:#FEF4E1;--hct:#A86200}
-.hf-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.hf-lab{font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
-.hf-no{font-weight:800;font-size:13px;color:var(--muted)}
-.hf-kick{align-self:flex-start;font-weight:800;font-size:12px;letter-spacing:1.5px;color:#fff;background:var(--hc);padding:5px 12px;border-radius:10px}
-.hafal.all .hf-kick{color:#3A2A1C}
-.hafal h2{color:var(--hct)!important}
-.hafal p{font-size:16px!important;line-height:1.55;color:var(--ink)!important;background:var(--hcb);border-radius:16px;padding:12px 14px}
-.hf-act{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between}
-.hf-btn{font:inherit;font-weight:700;font-size:14px;color:var(--ink);background:var(--card-2);border:2px solid var(--line);border-radius:14px;padding:9px 14px;min-height:44px;cursor:pointer}
-.hf-btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.hf-cta{font-weight:700;font-size:13.5px;color:var(--ink-2);padding:6px 0}
-.freezone,.fz{display:flex;flex-direction:column;gap:22px}
-html[data-fase="skd"] .webs #tryout{order:-1}
-.webs{align-items:start}
-.grid2>*{min-width:0;max-width:100%}
-.date.wide{grid-column:1/-1}
-.cb{display:flex;flex-direction:column;gap:14px;min-width:0}
-@media (min-width:900px){
- .prod .card.has-img{display:grid;grid-template-columns:384px 1fr;column-gap:28px;align-items:start;padding-left:28px;min-height:0}
- .prod .card.has-img > .galw{position:static;width:auto}
- .prod .card.has-img > *{margin-bottom:0}
-}
-@media (max-width:899px){
- .gal img{flex:0 0 84%}
- .gal img:only-child{flex:0 0 84%;margin:0 auto}
- .gal{justify-content:flex-start}
-}
-@media (min-width:900px){
- .pick-grid{grid-template-columns:repeat(2,1fr)}
- .opt{grid-template-columns:1fr auto;grid-template-areas:"who pp" "what what" "info go";align-content:start}
- .opt .pp{text-align:right} .opt.hot{grid-column:1/-1}
- .jnav{margin:0;padding:2px 0 6px}
-}
-
-</style>
-</head><body>
-<div class="tbar"><div class="wrap">
- <a class="brand" href="#" aria-label="asn.motion, ke atas"><img src="favicon.svg" alt="" width="30" height="30"><span>asn.motion</span></a>
- <nav aria-label="Menu utama" class="v-formasi"><a href="https://asnmotion.my.id/cek-formasi/">Cari Formasi</a><a href="https://asnmotion.my.id/tryout/">Tryout</a><a class="opt2" href="#pilih">Produk</a></nav>
- <nav aria-label="Menu utama" class="v-skd"><a href="#pilih">Produk</a><a href="#hafalan">Hafalan</a><a class="opt2" href="https://asnmotion.my.id/cek-formasi/">Formasi</a></nav>
- <a class="tcta v-formasi" href="#pro">Formasi Pro</a>
- <a class="tcta v-skd" href="https://asnmotion.my.id/tryout/">Tryout gratis</a>
-</div></div>
-<header class="hero">
- <div class="wrap">
-  <div class="top"><span class="free" data-count>SKD 2–21 Feb 2027</span></div>
-  <div class="hero-in">
-   <div class="v-formasi"><h1>Web cari dan sortir formasi <span>sesuai jurusanmu</span></h1>
-    <p>Formasi CPNS 2026, gratis tanpa login. Dibuat Mail, PNS yang lolos CPNS 2021. Ada juga ebook, planner, dan wallpaper hafalan SKD.</p>
-   </div>
-   <div class="v-skd"><h1>Kamu lemah di <span>subtes apa?</span></h1>
-    <p>Bekal SKD dari Mail, PNS yang lolos CPNS 2021: ebook buat materinya, planner buat jadwalnya, wallpaper buat hafalannya.</p>
-   </div>
-   <svg class="mail" viewBox="0 0 420 470" role="img" aria-label="Mail, karakter @asn.motion, melambaikan tangan">
-     <ellipse cx="211" cy="440" rx="78" ry="12" fill="#000" opacity=".15"/>
-     <rect x="174" y="296" width="38" height="120" fill="#7A8C3E"/><rect x="212" y="296" width="36" height="120" fill="#5F7232"/>
-     <rect x="160" y="408" width="52" height="28" rx="12" fill="#EDEDE8"/><rect x="211" y="408" width="52" height="28" rx="12" fill="#E2E2DC"/>
-     <path d="M146 190 L138 296" stroke="#24232B" stroke-width="36" stroke-linecap="round"/>
-     <circle cx="138" cy="304" r="18" fill="#F0B98A"/>
-     <rect x="128" y="170" width="144" height="140" rx="24" fill="#24232B"/>
-     <rect x="240" y="176" width="32" height="132" rx="10" fill="#1B1A21"/>
-     <path d="M258 198 L336 80" stroke="#24232B" stroke-width="36" stroke-linecap="round"/>
-     <circle cx="336" cy="70" r="18" fill="#F0B98A"/>
-     <rect x="196" y="156" width="30" height="22" fill="#E0A878"/>
-     <rect x="165" y="76" width="92" height="96" rx="30" fill="#F0B98A"/>
-     <path d="M165 118 Q165 176 211 176 Q257 176 257 118 L240 118 Q236 142 211 142 Q186 142 182 118Z" fill="#7A4A2A"/>
-     <rect x="196" y="121" width="30" height="13" rx="5" fill="#fff"/>
-     <rect x="163" y="90" width="96" height="22" rx="7" fill="#1F1E25"/>
-     <rect x="174" y="98" width="26" height="6" rx="3" fill="#6B6B78"/><rect x="222" y="98" width="26" height="6" rx="3" fill="#6B6B78"/>
-     <path d="M158 88 Q158 44 211 44 Q264 44 264 88Z" fill="#18171C"/>
-     <rect x="236" y="80" width="60" height="13" rx="6.5" fill="#18171C"/>
-     <path d="M188 176 L206 240 M234 176 L216 240" stroke="#E0453E" stroke-width="5" stroke-linecap="round"/>
-     <rect x="192" y="236" width="38" height="50" rx="6" fill="#fff"/>
-     <rect x="199" y="244" width="24" height="7" rx="2" fill="#E0453E"/>
-     <rect x="199" y="257" width="24" height="4" rx="2" fill="#B8B8C0"/><rect x="199" y="265" width="18" height="4" rx="2" fill="#B8B8C0"/>
-    </svg>
-  </div>
-  <div class="hcta v-formasi"><a class="hbtn" href="https://asnmotion.my.id/cek-formasi/"><span>🔍 Cari formasi gratis</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a><a class="hlink" href="#pro">Mau dicoret otomatis + 3 rekomendasi? Formasi Pro Rp24.000 →</a></div>
-  <div class="hcta v-skd"><a class="hbtn" href="https://asnmotion.my.id/tryout/"><span>📝 Coba tryout SKD gratis</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a><a class="hlink" href="#pilih">Lihat ebook, planner &amp; lainnya ↓</a></div>
- </div>
- <svg class="dunes" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true">
-  <path class="d1" d="M0 40 Q60 22 120 36 T240 32 T400 38 V70 H0Z"/><path class="d2" d="M0 56 Q90 40 200 54 T400 50 V70 H0Z"/>
- </svg>
-</header>
-<main class="wrap">
- <div class="trust v-skd" aria-label="Kenapa bisa dipercaya">
-  <span>✍️ <b>Ditulis Mail</b>, PNS Kemenkes, lolos CPNS 2021</span>
-  <span>🏅 <b>SKD 2021: 446</b>, tertinggi di formasinya</span>
-  <span>📄 Materi sesuai <b>kisi-kisi KepmenPANRB 674/2026</b></span>
- </div>
- <section class="pick" id="pilih" aria-label="Pilih produk">
-  <h2 class="sec-h">Bekal SKD dari Mail</h2>
-  <div class="bundle" data-k="bundle">
-   <span class="badge">PALING HEMAT</span>
-   <div class="bh"><b class="who">Bundle SKD Tanpa Drama</b><span class="pp"><s>Rp74.000</s> <strong>Rp59.000</strong></span></div>
-   <p class="bsub">Materi, jadwal, dan hafalan dalam satu paket. Tinggal jalan.</p>
-   <ul class="bl"><li><span class="bi">📘</span><span class="bt"><b>Ebook SKD Tanpa Drama</b><small>73 halaman: materi TWK, TIU, TKP + simulasi &amp; tryout</small></span><span class="bp">Rp49.000</span></li><li><span class="bi">🗓️</span><span class="bt"><b>Planner 4 Jalur</b><small>Jadwal 30 hari + 8 minggu, sesuai subtes terlemahmu</small></span><span class="bp">Rp15.000</span></li><li><span class="bi">📱</span><span class="bt"><b>Wallpaper Hafalan</b><small>28 kartu hafalan untuk layar kunci HP</small></span><span class="bp">Rp10.000</span></li><li><span class="bi">🎁</span><span class="bt"><b>Cheatsheet SKD</b><small>15 halaman ringkasan semua materi, buat review H-7</small></span><span class="bp free">BONUS</span></li></ul>
-   <p class="bsave">Hemat Rp15.000. Cuma <b>+Rp10.000</b> dari beli ebook saja, sudah dapat planner, wallpaper, dan cheatsheet.</p>
-   <a class="bgo" href="https://lynk.id/asnmotion/27ey11exnnvv" target="_blank" rel="noopener">Ambil Bundle · Rp59.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
-   <span class="bnote">Bayar di lynk.id · file langsung dikirim ke email · bisa dibuka di HP</span>
-   <a class="info" href="#bundle">Lihat contoh isinya ↓</a>
-  </div>
-  <h3 class="sub-h">Atau beli satuan</h3>
-  <div class="singles"><div class="srow" data-k="ebook"><span class="st"><b>Ebook saja</b><small>Sudah punya jadwal sendiri, butuh materinya</small><a class="info" href="#ebook">Lihat isinya ↓</a></span><span class="sp">Rp49.000</span><a class="go" href="https://lynk.id/asnmotion/qkm74wx2w51j" target="_blank" rel="noopener">Ambil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div><div class="srow" data-k="planner"><span class="st"><b>Planner saja</b><small>Sudah punya materi, bingung hari ini belajar apa</small><a class="info" href="#planner">Lihat isinya ↓</a></span><span class="sp">Rp15.000</span><a class="go" href="https://lynk.id/asnmotion/ko78jojzyrjy" target="_blank" rel="noopener">Ambil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div><div class="srow" data-k="wallpaper"><span class="st"><b>Wallpaper saja</b><small>Mau hafalan tiap buka HP</small><a class="info" href="#wallpaper">Lihat isinya ↓</a></span><span class="sp">Rp10.000</span><a class="go" href="https://lynk.id/asnmotion/q2y812xvd2q2" target="_blank" rel="noopener">Ambil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div><div class="srow v-formasi" data-k="pro"><span class="st"><b>Formasi Pro</b><small>Belum submit formasi? Coret otomatis + 3 rekomendasi</small><a class="info" href="#pro">Lihat isinya ↓</a></span><span class="sp">Rp24.000</span><a class="go" href="https://lynk.id/asnmotion/xvjp90l2p7lp" target="_blank" rel="noopener">Ambil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></div>
- </section>
- <h2 class="sec-h" id="detail">Detail produk</h2>
- <div class="prod"><section class="card has-img" id="pro" data-k="pro">
-  <div class="galw"><div class="gal" tabindex="0" aria-label="Gambar Formasi Pro"><img src="img/pro.webp" alt="Formasi Pro di web Cari Formasi" width="720" height="720" loading="lazy" decoding="async"></div><figure class="testi t-d" aria-hidden="true"><figcaption>💬 Kata mereka </figcaption><div class="tl" tabindex="0" aria-label="Testimoni, geser untuk lihat lainnya"><blockquote><p>Jadi tahu formasi dan ada gambaran rasionya, dan juga dikasih rekomendasi formasi yang cocok buat aku setelah isi tes kenali diri. Kerenn kakkk, sangatt membantuuu</p><cite>Bil · S-1 Akuntansi, pengguna Formasi Pro</cite></blockquote></div></figure></div><div class="cb"><span class="tag">PRODUK</span><h2>Formasi Pro</h2><p class="v-formasi">Bingung dan ragu mau daftar formasi yang mana? Formasi Pro menyaring, membandingkan, dan merangkum pilihanmu, jadi gampang dipertimbangkan sendiri maupun dibahas bareng orang tua atau orang terdekat. Paling berguna kalau kamu belum submit formasi di SSCASN (pendaftaran tutup 21 Des 2026).</p><p class="v-skd">Pendaftaran diperpanjang sampai 27 Des 2026. Belum submit? Pro mencoret formasi yang belum bisa kamu lamar dan memberi 3 rekomendasi. Sudah submit? Yang masih kepakai tinggal checklist materi SKB, jadi untuk persiapan SKD ebook atau Bundle lebih tepat.</p><figure class="testi t-m"><figcaption>💬 Kata mereka </figcaption><div class="tl" tabindex="0" aria-label="Testimoni, geser untuk lihat lainnya"><blockquote><p>Jadi tahu formasi dan ada gambaran rasionya, dan juga dikasih rekomendasi formasi yang cocok buat aku setelah isi tes kenali diri. Kerenn kakkk, sangatt membantuuu</p><cite>Bil · S-1 Akuntansi, pengguna Formasi Pro</cite></blockquote></div></figure><details class="more"><summary>Lihat isi lengkap</summary><div class="more-in"><ul class="list"><li>Formasi yang belum bisa kamu lamar (usia, TOEFL, STR, dll.) dicoret otomatis, lengkap alasannya</li><li>3 rekomendasi formasi untuk jurusanmu: Incaran, Seimbang, Aman, dengan alasan di tiap pilihan</li><li>Bandingkan 3 formasi berdampingan: lokasi, kuota, rasio, penghasilan, batas usia, syarat tambahan</li><li>Rencana Daftar-ku (PDF): rangkuman pilihanmu + dokumen + jadwal + langkah daftar, siap dicetak atau dikirim ke orang tua</li><li>Checklist materi SKB per formasi, label formasi baru, radar minat</li></ul><div class="beda"><h3>Bedanya dari web cari formasi lain</h3><ul><li><b>Disaring untukmu, bukan cuma daftar</b><span>Web cari formasi umumnya menampilkan semua formasi. Pro mencoret yang belum bisa kamu lamar, lengkap dengan alasannya.</span></li><li><b>Saran keputusan, bukan urutan angka</b><span>Hasilnya 3 pilihan berlapis (Incaran, Seimbang, Aman) dengan alasan di tiap pilihan.</span></li><li><b>Langsung nyambung ke persiapan SKB</b><span>Formasi pilihanmu dapat checklist materi SKB (acuan resmi 2024) dan rencana daftar.</span></li></ul></div></div></details><p class="price">Rp24.000 <small>akses sampai 30 Apr 2027</small></p>
-  <div class="btns"><a class="btn primary" href="https://lynk.id/asnmotion/xvjp90l2p7lp" target="_blank" rel="noopener"><span>Ambil Formasi Pro di lynk.id<small>Pembayaran &amp; pengiriman otomatis lewat lynk.id</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></div></section><section class="card has-img" id="ebook" data-k="ebook">
-  <div class="galw"><div class="gal" tabindex="0" aria-label="Gambar Ebook SKD Tanpa Drama Edisi 2026"><img src="img/ebook-1.webp" alt="Sampul ebook SKD Tanpa Drama Edisi CPNS 2026" width="720" height="720" loading="lazy" decoding="async"><img src="img/ebook-2.webp" alt="Daftar isi: 8 bab + bonus" width="720" height="720" loading="lazy" decoding="async"><img src="img/ebook-3.webp" alt="Contoh halaman: Bab 4 silogisme" width="720" height="720" loading="lazy" decoding="async"></div><p class="gal-h">Geser untuk lihat isinya → (3 gambar)</p><figure class="testi t-d many" aria-hidden="true"><figcaption>💬 Kata mereka <span class="tn">geser →</span></figcaption><div class="tl" tabindex="0" aria-label="Testimoni, geser untuk lihat lainnya"><blockquote><p>Materinya mudah bangett dipahamii. Makasii banyak yaa udah dipanduu 😭</p><cite>@fer*** · pembeli, DM Instagram</cite></blockquote><blockquote><p>amaze sih isinya lengkap banget ternyataa, suka banget juga sama design nya 👍</p><cite>@mua*** · pembeli, DM Instagram</cite></blockquote></div></figure></div><div class="cb"><span class="tag">PRODUK</span><h2>Ebook SKD Tanpa Drama Edisi 2026</h2><p>Belajar TWK, TIU, dan TKP dari nol dengan bahasa santai. Ditulis PNS yang ikut seleksi CPNS 2021 dan diangkat CPNS 2022.</p><figure class="testi t-m many"><figcaption>💬 Kata mereka <span class="tn">geser →</span></figcaption><div class="tl" tabindex="0" aria-label="Testimoni, geser untuk lihat lainnya"><blockquote><p>Materinya mudah bangett dipahamii. Makasii banyak yaa udah dipanduu 😭</p><cite>@fer*** · pembeli, DM Instagram</cite></blockquote><blockquote><p>amaze sih isinya lengkap banget ternyataa, suka banget juga sama design nya 👍</p><cite>@mua*** · pembeli, DM Instagram</cite></blockquote></div></figure><details class="more"><summary>Lihat isi lengkap</summary><div class="more-in"><ul class="list"><li>Materi aturan CPNS 2026, termasuk penalaran induktif, matriks, dan Bahasa Indonesia</li><li>Mind map dan trik menghafal TWK</li><li>Latihan soal + pembahasan, jadwal belajar sambil kerja/kuliah</li><li>Bonus Buku Saku 12 halaman: rangkuman hafalan &amp; rumus cepat TWK, TIU, TKP</li></ul><div class="beda"><h3>Bedanya dari ebook CPNS pasaran</h3><ul><li><b>Aturan 2026 dicek dari dokumen aslinya</b><span>Passing grade dan aturan main diambil dari KepmenPANRB 674/2026 dan PermenPANRB 18/2026, sumbernya ditulis.</span></li><li><b>Bukan tumpukan ribuan soal</b><span>Tiap pembahasan ada cara dasar, cara cepat, dan jebakannya. Ada Peta Tambal biar tryout gratis mana pun jadi rencana belajar.</span></li><li><b>Mulai dari pilih formasi</b><span>Ada bab milih formasi (tabel Excel atau web Cari Formasi) dan jadwal versi sambil kerja/kuliah.</span></li></ul></div></div></details><p class="price">Rp49.000</p>
-  <div class="btns"><a class="btn primary" href="https://lynk.id/asnmotion/qkm74wx2w51j" target="_blank" rel="noopener"><span>Ambil Ebook di lynk.id<small>Pembayaran &amp; pengiriman otomatis lewat lynk.id</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></div></section><section class="card main has-img" id="bundle" data-k="bundle">
-  <div class="galw"><div class="gal" tabindex="0" aria-label="Gambar Bundle SKD Tanpa Drama: Ebook + Planner + Wallpaper"><img src="img/bundle-1.webp" alt="Bundle SKD Tanpa Drama: ebook, planner, wallpaper" width="720" height="720" loading="lazy" decoding="async"><img src="img/bundle-2.webp" alt="Isi bundle: tiga alat + bonus Cheatsheet SKD" width="720" height="720" loading="lazy" decoding="async"></div><p class="gal-h">Geser untuk lihat isinya → (2 gambar)</p></div><div class="cb"><span class="tag">PALING HEMAT</span><h2>Bundle SKD Tanpa Drama: Ebook + Planner + Wallpaper</h2><p>Buat yang mau sekalian: ebook buat materinya, planner buat jadwalnya, wallpaper buat hafalannya. Plus bonus Cheatsheet SKD 15 halaman buat review cepat.</p><details class="more" open><summary>Lihat isi lengkap</summary><div class="more-in"><ul class="list"><li>Ebook SKD Tanpa Drama Edisi 2026 (73 halaman) + simulasi &amp; tryout</li><li>Planner 4 Jalur: jadwal 30 hari (±75 menit/hari) + versi santai 8 minggu</li><li>Wallpaper Hafalan: 28 kartu TWK, TIU, TKP untuk layar kunci HP</li></ul><div class="bonus"><h3>🎁 Bonus khusus bundle</h3><ul><li>Cheatsheet SKD 15 halaman: ringkasan semua materi, pas buat review H-7</li></ul></div><div class="beda"><h3>Kenapa bundle?</h3><ul><li><b>Materi, jadwal, hafalan nyambung</b><span>Planner menunjuk subbab ebook di tiap topik, wallpaper diringkas dari Buku Saku ebook.</span></li><li><b>Tinggal jalan</b><span>Nggak perlu nyusun jadwal sendiri: buka planner, belajar dari ebook, ulang lewat wallpaper.</span></li></ul></div></div></details><p class="price"><s>Rp74.000</s> Rp59.000<small>Beli terpisah Rp74.000. Di Bundle Rp59.000, plus bonus Cheatsheet SKD.</small></p>
-  <div class="btns"><a class="btn primary" href="https://lynk.id/asnmotion/27ey11exnnvv" target="_blank" rel="noopener"><span>Ambil Bundle di lynk.id<small>Pembayaran &amp; pengiriman otomatis lewat lynk.id</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></div></section><section class="card has-img" id="planner" data-k="planner">
-  <div class="galw"><div class="gal" tabindex="0" aria-label="Gambar Planner SKD Tanpa Drama · 4 Jalur"><img src="img/planner-1.webp" alt="Hari ini belajar apa? Planner 4 jalur, 30 hari atau 8 minggu" width="720" height="720" loading="lazy" decoding="async"><img src="img/planner-2.webp" alt="Hari yang sama, isinya beda sesuai jalur" width="720" height="720" loading="lazy" decoding="async"></div><p class="gal-h">Geser untuk lihat isinya → (2 gambar)</p></div><div class="cb"><span class="tag new">BARU</span><h2>Planner SKD Tanpa Drama · 4 Jalur</h2><p>Bingung hari ini belajar apa? Tes Jalur 5 menit, lalu tinggal buka, kerjakan, centang. Porsinya disesuaikan: yang lemah dikejar, yang kuat dijaga.</p><p class="note">Isinya jadwal &amp; target, bukan bank soal. Soal latihan pakai ebook atau tryout mana pun.</p><details class="more"><summary>Lihat isi lengkap</summary><div class="more-in"><ul class="list"><li>Dapat 2 planner: 30 Hari (±75 menit/hari) dan 8 Minggu (±45 menit/hari). Pilih satu sesuai sisa waktumu</li><li>4 jalur di tiap planner: Fokus TIU, Fokus TWK, Fokus TKP, Seimbang</li><li>Tabel kapan harus mulai sesuai tanggal SKD, Tracker skor tryout + aturan pindah jalur</li><li>Nomor subbab ebook di tiap topik, jadi langsung tahu harus baca bagian mana</li></ul><div class="beda"><h3>Bedanya dari jadwal belajar biasa</h3><ul><li><b>Ngikutin kelemahanmu</b><span>Subtes terlemah dapat porsi sesi utama terbanyak, dua lainnya tetap dijaga supaya nggak karatan.</span></li><li><b>Bisa pindah jalur</b><span>Habis tryout kelemahan berubah? Pindah jalur dan lanjut tanpa mengulang dari awal.</span></li></ul></div></div></details><p class="price">Rp15.000</p>
-  <div class="btns"><a class="btn primary" href="https://lynk.id/asnmotion/ko78jojzyrjy" target="_blank" rel="noopener"><span>Ambil Planner di lynk.id<small>Pembayaran &amp; pengiriman otomatis lewat lynk.id</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></div></section><section class="card has-img" id="wallpaper" data-k="wallpaper">
-  <div class="galw"><div class="gal" tabindex="0" aria-label="Gambar Wallpaper Hafalan SKD"><img src="img/wallpaper-1.webp" alt="Wallpaper hafalan di layar kunci HP" width="720" height="720" loading="lazy" decoding="async"><img src="img/wallpaper-2.webp" alt="28 kartu hafalan TWK, TIU, TKP" width="720" height="720" loading="lazy" decoding="async"></div><p class="gal-h">Geser untuk lihat isinya → (2 gambar)</p></div><div class="cb"><span class="tag new">BARU</span><h2>Wallpaper Hafalan SKD</h2><p>28 kartu hafalan untuk layar kunci HP. Tiap buka HP, sekalian hafalan tanpa buka buku.</p><p class="note">Isinya diringkas dari Buku Saku SKD Tanpa Drama, dalam format lockscreen.</p><details class="more"><summary>Lihat isi lengkap</summary><div class="more-in"><ul class="list"><li>16 TWK: sejarah Pancasila, Garuda, pasal UUD, lembaga negara, kata baku, EYD V</li><li>8 TIU: silogisme, ingkaran, kuadrat, deret, rumus soal cerita, figural</li><li>2 TKP + 2 strategi: pola nilai 1–5, passing grade, strategi hari tes</li><li>PNG 1080×2340, kartu di tengah supaya nggak ketutup jam</li></ul></div></details><p class="price">Rp10.000</p>
-  <div class="btns"><a class="btn primary" href="https://lynk.id/asnmotion/q2y812xvd2q2" target="_blank" rel="noopener"><span>Ambil Wallpaper di lynk.id<small>Pembayaran &amp; pengiriman otomatis lewat lynk.id</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></div></section></div>
- <section class="card hafal twk" id="hafalan" aria-live="polite">
-  <div class="hf-top"><span class="hf-lab">Hafalan hari ini</span><span class="hf-no" data-hf-no>1/24</span></div>
-  <span class="hf-kick" data-hf-kick>TWK · PANCASILA</span>
-  <h2 data-hf-title>Yuk Sini Sayang</h2>
-  <p data-hf-body>Pengusul dasar negara di sidang I BPUPKI: <b>Yamin</b> (29 Mei) → <b>Soepomo</b> (31 Mei) → <b>Soekarno</b> (1 Juni 1945). Jebakan: dr. Radjiman itu ketua BPUPKI, bukan pengusul.</p>
-  <div class="hf-act"><button type="button" class="hf-btn" data-hf-next>Kartu lain ↻</button>
-   <a class="hf-cta" href="#wallpaper">28 kartu ini ada versi wallpaper HP-nya ↓</a></div>
- </section>
-<script>window.__HAFAL=[["twk", "TWK · PANCASILA", "Yuk Sini Sayang", "Pengusul dasar negara di sidang I BPUPKI: <b>Yamin</b> (29 Mei) → <b>Soepomo</b> (31 Mei) → <b>Soekarno</b> (1 Juni 1945). Jebakan: dr. Radjiman itu ketua BPUPKI, bukan pengusul."], ["twk", "TWK · LAMBANG NEGARA", "17 – 8 – 19 – 45", "Bulu Garuda: sayap <b>17</b>, ekor <b>8</b>, pangkal ekor <b>19</b>, leher <b>45</b>. Perancang Sultan Hamid II, diatur Pasal 36A UUD 1945."], ["twk", "TWK · PROKLAMASI", "Perumus ≠ pengetik", "Teks dirumuskan Soekarno, Hatta, Soebardjo di rumah Laksamana Maeda, lalu <b>diketik Sayuti Melik</b>. Tulisan tangan = naskah klad, hasil ketikan = naskah otentik."], ["twk", "TWK · SIDANG PPKI", "18 Agustus 1945", "PPKI mengesahkan <b>UUD 1945</b> dan memilih Presiden–Wapres. Jebakan: pilihan “hasil sidang 19 Agustus” sering jadi pengecoh."], ["twk", "TWK · UUD 1945", "BenBa LamLa", "Pasal 35 <b>Ben</b>dera · 36 <b>Ba</b>hasa · 36A <b>Lam</b>bang · 36B <b>La</b>gu kebangsaan."], ["twk", "TWK · UUD 1945", "LiMa CerTer", "Tujuan negara (Pembukaan alinea 4): <b>Li</b>ndungi segenap bangsa, <b>Ma</b>jukan kesejahteraan umum, <b>Cer</b>daskan kehidupan bangsa, ikut <b>Ter</b>tibkan dunia."], ["twk", "TWK · LEMBAGA NEGARA", "MK = Konstitusi", "MK menguji <b>UU terhadap UUD</b>. MA menguji aturan di bawah UU terhadap UU. Jebakan: DPA sudah dihapus setelah amandemen."], ["twk", "TWK · KONSTITUSI", "URSU", "<b>U</b>UD 1945 → Konstitusi <b>R</b>IS → UUD<b>S</b> 1950 → kembali ke <b>U</b>UD 1945 lewat Dekrit 5 Juli 1959."], ["twk", "TWK · BELA NEGARA", "Ci Sa Se Re Ka", "<b>Ci</b>nta tanah air, <b>Sa</b>dar berbangsa & bernegara, <b>Se</b>tia pada Pancasila, <b>Re</b>la berkorban, <b>K</b>emampuan <b>a</b>wal bela negara."], ["twk", "TWK · INTEGRITAS", "Tolak, simpan, lapor", "Hadiah dari pihak yang berurusan dengan pekerjaanmu: <b>tolak</b>. Terpaksa diterima? Simpan, jangan dipakai, lapor KPK paling lambat <b>30 hari kerja</b>."], ["twk", "TWK · BAHASA INDONESIA", "Kata baku favorit soal", "aktivitas · analisis · apotek · izin · jadwal · kuitansi · praktik · risiko · silakan · zaman. Bentuk lain (aktifitas, ijin, resiko…) tidak baku."], ["twk", "TWK · EYD V", "“di” dipisah atau disambung?", "Bisa diganti “ke/dari” → kata depan, <b>dipisah</b>: di lemari. Diikuti kata kerja → <b>disambung</b>: disimpan."], ["twk", "TWK · NASIONALISME", "Tonggak bangsa", "20 Mei 1908 <b>Budi Utomo</b> · 28 Okt 1928 <b>Sumpah Pemuda</b> · 13 Des 1957 <b>Deklarasi Djuanda</b> (Hari Nusantara)."], ["tiu", "TIU · VERBAL", "Ingkaran “semua”", "Ingkaran “Semua A adalah B” = <b>“Ada A yang bukan B”</b>. Bukan “Semua A bukan B”."], ["tiu", "TIU · VERBAL", "Jalan basah ≠ hujan", "“Jika hujan maka jalan basah. Jalan basah.” → <b>tidak bisa disimpulkan</b>. Jalan bisa basah karena hal lain."], ["tiu", "TIU · NUMERIK", "Naik 20%, turun 20%", "100 → 120 → <b>96</b>. Tidak kembali ke angka awal."], ["tiu", "TIU · NUMERIK", "Kuadrat ujung 5", "35² → 3 × 4 = 12, tempel 25 → <b>1.225</b>. Coba: 45² → 4 × 5 = 20, tempel 25 → 2.025."], ["tiu", "TIU · SOAL CERITA", "Kerja bersama", "(a × b) ÷ (a + b). Sendiri 6 hari & 12 hari → 72 ÷ 18 = <b>4 hari</b>. Hasilnya pasti lebih cepat dari orang tercepat."], ["tiu", "TIU · SOAL CERITA", "Untung %", "Selalu bagi dengan <b>harga beli</b>. Beli 80rb, jual 100rb → 20 ÷ 80 = <b>25%</b>, bukan 20%."], ["tiu", "TIU · FIGURAL", "PRAJU(rit)", "Cek satu sifat per langkah: <b>P</b>osisi, <b>R</b>otasi, <b>A</b>rsiran, <b>J</b>umlah sisi/titik, <b>U</b>kuran. Biasanya hanya 1–2 yang berubah."], ["tkp", "TKP · POLA NILAI", "PSPKA", "Jawaban bernilai 5 biasanya <b>P</b>roaktif, <b>S</b>olutif, <b>P</b>rofesional, <b>K</b>olaboratif, <b>A</b>dil."], ["tkp", "TKP · JEBAKAN", "Lapor atasan bukan selalu 5", "Masih wewenangmu? <b>Selesaikan sendiri</b>, lalu laporkan hasilnya. Langsung melempar ke atasan biasanya bukan pilihan terbaik."], ["all", "ANGKA WAJIB", "13 – 16 – 3,7", "Passing grade umum 2026: TWK 65 = <b>13 benar</b>, TIU 80 = <b>16 benar</b>, TKP 166 = rata-rata <b>3,7</b> per soal. Harus lolos ketiganya."], ["all", "STRATEGI TES", "Jangan ada soal kosong", "Salah dan kosong sama-sama bernilai 0. Lima menit terakhir, pastikan <b>semua soal terisi</b>."]];</script>
- <div class="freezone" id="gratis">
-  <div class="fz fz-web"><h2 class="sec-h">Web gratis</h2><div class="grid2 webs"><section class="card main" id="web">
-  <span class="tag">WEB GRATIS</span>
-  <h2>Cari Formasi CPNS 2026</h2><p>Ketik jurusan di ijazahmu, semua formasi CPNS 2026 yang menerima jurusanmu langsung muncul. Lengkap dengan kuota, syarat, gaji, dan tugas jabatannya.</p><ul class="list"><li>9 dari 10 pengguna merasa terbantu (192 dari 214 penilaian di web)</li><li>Saring per provinsi, cari yang dekat rumah</li><li>Materi SKB per formasi (acuan resmi 2024)</li><li>Data diambil dari SSCASN dan diperbarui berkala</li></ul><figure class="testi t-m many"><figcaption>💬 Kata mereka <span class="tn">geser →</span></figcaption><div class="tl" tabindex="0" aria-label="Testimoni, geser untuk lihat lainnya"><blockquote><p>Nggak expect ternyata bisa ngebantu banget biar ngga bimbang</p><cite>FN · S-1 Perbankan Syariah · ulasan di web</cite></blockquote><blockquote><p>Setelah lama dilema akhirnya dapat solusi.</p><cite>S-1 Manajemen Keuangan · ulasan di web</cite></blockquote><blockquote><p>Mencari data sangat cepat dan tepat, jadi tidak banyak makan waktu.. sehingga membuat keputusan memilih sangat cepat. Good job team!🙏🏻</p><cite>Flo · D-III Kesekretariatan · ulasan di web</cite></blockquote><blockquote><p>Jadi tau formasi yg linear dengan jurusan S1 pendidikan agama Islam</p><cite>S-1 Pendidikan Agama Islam · ulasan di web</cite></blockquote><blockquote><p>Jadi tahu formasi yang terlihat paling cocok untukku</p><cite>HN · S-1 Akuntansi · ulasan di web</cite></blockquote><blockquote><p>Ternyata sangat membantu ya, itu juga bukan yang Pro. Aku bisa liat formasi yang mungkin relate sama jurusan aku.</p><cite>@hoo*** · ikut uji coba, DM Instagram</cite></blockquote><blockquote><p>Terima kasih kak sudah buat web ini, sangatt membantu 🙌🙌</p><cite>@nab*** · DM Instagram</cite></blockquote><blockquote><p>Web dan kontennya ngebantu bangett dan seru lagi hihi</p><cite>@alo*** · DM Instagram</cite></blockquote></div></figure>
-  <div class="btns"><a class="btn primary" href="https://asnmotion.my.id/cek-formasi/" target="_blank" rel="noopener"><span>Buka web Cari Formasi<small>Gratis · tanpa login</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></section><section class="card main" id="tryout">
-  <span class="tag">WEB GRATIS · BARU</span>
-  <h2>Tryout SKD 2026 · 10 Paket</h2><p>110 soal dalam 100 menit, persis format SKD 2026. Selesai tryout langsung kelihatan skor tiap subtes, topik yang perlu ditambal, dan pembahasan lengkap yang nyambung ke subbab ebook.</p><ul class="list"><li>Nilai otomatis sesuai passing grade 65 / 80 / 166</li><li>Mode simulasi (timer 100 menit) atau mode latihan</li><li>Progres tersimpan otomatis, tanpa login</li></ul>
-  <div class="btns"><a class="btn primary" href="https://asnmotion.my.id/tryout/" target="_blank" rel="noopener"><span>Mulai tryout gratis<small>10 paket · 1.100 soal</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></section></div></div>
-  <div class="fz fz-files"><h2 class="sec-h" id="gratis2">File gratis</h2><div class="grid2"><section class="card" id="peta">
-  <span class="tag bonus">GRATIS</span>
-  <h2>Peta Hafalan TWK</h2><p>Rangkuman hafalan TWK dalam bentuk peta, lengkap dengan trik cepat ingat.</p>
-  <div class="btns"><a class="btn ghost" href="https://lynk.id/asnmotion/g39n4307eryz" target="_blank" rel="noopener"><span>Ambil Peta Hafalan TWK<small>PDF · gratis</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></div></section><section class="card" id="excel">
-  <span class="tag bonus">GRATIS · VERSI MANUAL</span>
-  <h2>Excel Strategi Pilih Formasi</h2><p>Versi manual untuk yang suka mencatat sendiri di laptop: tulis formasi yang cocok sama ijazahmu, jawab 3 pertanyaan, lalu Excel nyoret yang belum pas dan kasih peringkat.</p><p class="note warn">Datanya tidak diperbarui otomatis. Untuk data formasi terbaru, pakai web Cari Formasi.</p>
-  <div class="btns"><a class="btn ghost" href="https://lynk.id/asnmotion/pgq3rgd9pvo8" target="_blank" rel="noopener"><span>Ambil Excel + panduannya<small>File Excel + PDF cara pakai · gratis</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></div></section></div></div>
- </div>
- <div class="grid2 end"><section class="card faq" id="faq">
-  <h2>Pertanyaan yang sering ditanya</h2>
-  <details><summary>File dikirim lewat mana dan formatnya apa?</summary><p>Semua file berupa PDF/PNG, bisa dibuka di HP. Setelah bayar, link unduhan muncul di halaman lynk.id dan dikirim ke emailmu.</p></details><details><summary>Beda Bundle dengan beli ebook saja?</summary><p>Ebook saja berisi materi. Bundle = ebook + Planner 4 Jalur (jadwal 30 hari + versi 8 minggu) + Wallpaper Hafalan (28 kartu) + bonus Cheatsheet SKD 15 halaman. Selisihnya cuma Rp10.000 dari ebook saja.</p></details><details><summary>Cheatsheet itu apa? Sama dengan Buku Saku?</summary><p>Beda. Cheatsheet berisi 15 halaman ringkasan semua materi SKD per topik, plus strategi hari H dan Peta Tambal mini untuk menentukan halaman mana yang perlu diulang setelah tryout. Bonus khusus pembeli Bundle.</p></details><details><summary>Planner ada soalnya?</summary><p>Tidak. Planner berisi jadwal dan target belajar harian (30 hari atau 8 minggu) sesuai subtes terlemahmu. Soal latihan pakai ebook atau tryout gratis di asnmotion.my.id/tryout.</p></details><details><summary>Isi wallpaper sama dengan Buku Saku?</summary><p>Isinya diringkas dari Buku Saku, tapi dalam bentuk 28 kartu untuk layar kunci HP. Sudah punya ebook? Anggap ini versi lockscreen dari Buku Saku-mu.</p></details><details><summary>Belum yakin? Coba dulu yang gratis</summary><p>Kerjakan tryout gratis (110 soal, ada pembahasan) dan Peta Hafalan TWK. Hasil tryout menunjukkan subbab ebook yang perlu kamu pelajari, jadi kamu bisa menilai sendiri cocok atau tidak.</p></details><details><summary>Boleh membagikan file ke teman?</summary><p>File berlisensi pribadi untuk pembeli. Mohon tidak disebar atau dijual ulang. Kalau temanmu terbantu, ajak beli sendiri ya, itu yang bikin aku bisa terus update materinya.</p></details><details><summary>File nggak masuk email atau link nggak bisa dibuka?</summary><p>Cek folder spam/promosi dulu. Masih nggak ada? DM @asn.motion, kirim email + ID transaksi lynk.id, aku kirim ulang.</p></details><details><summary>Apakah dijamin lolos?</summary><p>Tidak. Semua alat dan materi di sini membantu persiapan supaya lebih terarah. Kelulusan tetap ditentukan hasil tesmu dan keputusan resmi BKN.</p></details>
-  <details class="faq-pro"><summary>Sudah beli Formasi Pro? Bantuan login & akses</summary><div><p><b>Setelah bayar, kapan bisa masuk Formasi Pro?</b><br>Biasanya beberapa menit setelah pembayaran berhasil. Buka asnmotion.my.id/cek-formasi → Langkah 4 → isi email yang kamu pakai saat bayar → Masuk Pro.</p><p><b>Muncul &quot;email belum terdaftar&quot;, padahal sudah bayar?</b><br>Pastikan ejaannya persis sama dengan email saat bayar (huruf besar/kecil tidak masalah). Tunggu 5–10 menit lalu coba lagi. Masih gagal? DM @asn.motion, kirim email + ID transaksi lynk.id, aksesmu aku aktifkan manual.</p><p><b>Salah ketik email waktu bayar?</b><br>Tenang, uangmu nggak hilang. DM @asn.motion dengan bukti bayar (ID transaksi lynk.id) dan email yang benar, aksesnya aku pindahkan.</p><p><b>Formasi Pro bisa dipakai di berapa perangkat?</b><br>3 perangkat atau browser. Ganti HP atau browser dan muncul &quot;sudah dipakai di 3 perangkat&quot;? DM @asn.motion, perangkat lamamu aku reset.</p><p><b>Radar minat kok belum ada angkanya?</b><br>Radar baru menampilkan angka setelah ada minimal 30 pengguna Pro aktif, supaya angkanya tidak menyesatkan.</p></div></details>
- </section>
- <section class="card">
-  <h2>Tanggal yang wajib kamu ingat</h2>
-  <div class="dates"><div class="date"><small>Pendaftaran tutup (diperpanjang)</small><b>27 Des 2026</b></div>
-   <div class="date"><small>Hasil administrasi</small><b>5–8 Jan 2027</b></div>
-   <div class="date wide"><small>Tes SKD</small><b>2–21 Feb 2027</b></div></div>
-  <span class="src">Sumber: Surat Kepala BKN No. 9002/B-KS.04.01/SD/K/2026 (perpanjangan) dan No. 7758/B-KS.04.01/SD/K/2026. Cek selalu sscasn.bkn.go.id.</span>
- </section></div>
- <footer>
-  <a class="follow" href="https://www.instagram.com/asn.motion/" target="_blank" rel="noopener">Follow @asn.motion</a>
-  <span>Semua alat dan materi di sini membantu persiapan, bukan jaminan lolos. Keputusan akhir selalu ikut pengumuman resmi BKN dan instansi.</span>
- </footer>
-</main>
-<div class="sbar v-skd" id="sbar" hidden><span><b>Bundle SKD</b><small><s>Rp74.000</s> Rp59.000 · + bonus Cheatsheet</small></span><a href="https://lynk.id/asnmotion/27ey11exnnvv" target="_blank" rel="noopener">Ambil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div>
-<script>(function(){var b=document.getElementById('sbar'),p=document.getElementById('pilih'),d=document.getElementById('bundle'),f=document.querySelector('footer');if(!b||!p||!('IntersectionObserver' in window))return;var v={};var io=new IntersectionObserver(function(es){es.forEach(function(x){v[x.target.id||'f']=x.isIntersecting});var past=p.getBoundingClientRect().bottom<0;b.hidden=!(past&&!v.bundle&&!v.f);});[p,d,f].forEach(function(n){if(n)io.observe(n)});addEventListener('scroll',function(){var past=p.getBoundingClientRect().bottom<0;b.hidden=!(past&&!v.bundle&&!v.f);},{passive:true});})();</script>
-<script>
-(function(){
-  var H=document.documentElement, f=H.getAttribute('data-fase');
-  function wib(){ var d=new Date(Date.now()+7*36e5); return Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()); }
-  function hari(iso){ var p=iso.split('-'); return Math.round((Date.UTC(+p[0],p[1]-1,+p[2])-wib())/864e5); }
-  var c=document.querySelector('[data-count]');
-  if(c){ var n,t;
-    if(f!=='skd'){ n=hari('2026-12-21'); t=n>0?('Daftar tutup H-'+n):(n===0?'Hari terakhir daftar':'SKD 2–21 Feb 2027'); }
-    else { n=hari('2027-02-02'); var m=hari('2027-02-21'); t=n>0?('SKD H-'+n):(m>=0?'SKD sedang berjalan':'CPNS 2026'); }
-    c.textContent=t; }
-  var D=window.__HAFAL, card=document.getElementById('hafalan'); if(!D||!D.length||!card) return;
-  var i=Math.floor(wib()/864e5)%D.length;
-  function show(j){ var x=D[j]; card.className='card hafal '+x[0];
-    card.querySelector('[data-hf-kick]').textContent=x[1]; card.querySelector('[data-hf-title]').textContent=x[2];
-    card.querySelector('[data-hf-body]').innerHTML=x[3]; card.querySelector('[data-hf-no]').textContent=(j+1)+'/'+D.length; }
-  show(i);
-  var b=card.querySelector('[data-hf-next]'); if(b) b.addEventListener('click',function(){ i=(i+1)%D.length; show(i); });
-})();
-</script>
-<script>
-(function(){
-  var API="https://formasi-pro.asnmotion.workers.dev", M={"cek-formasi": "web", "tryout": "tryout", "pgq3rgd9pvo8": "excel", "g39n4307eryz": "peta", "vBMNWovmTqCLK2DC7": "form", "eem9060ppoy2": "paket", "xvjp90l2p7lp": "pro", "qkm74wx2w51j": "ebook", "27ey11exnnvv": "bundle", "ko78jojzyrjy": "planner", "q2y812xvd2q2": "wallpaper"};
-  var ig=/Instagram/i.test(navigator.userAgent);
-  function send(k){ try{ fetch(API+"/api/hit",{method:"POST",mode:"no-cors",keepalive:true,body:JSON.stringify({k:k})}).catch(function(){}); }catch(e){} }
-  var ads=/utm_source=meta/i.test(location.search), fb=/FBAN|FBAV|FB_IAB/i.test(navigator.userAgent);
-  var v="landing_view"+(ads?"_ads":ig?"_ig":fb?"_fb":"");
-  try{ if(!sessionStorage.getItem("hit-v")){ sessionStorage.setItem("hit-v","1"); send(v); } }catch(e){ send(v); }
-  document.addEventListener("click",function(e){
-    var a=e.target.closest&&e.target.closest("a[href]"); if(!a) return;
-    var h=a.href, k=null;
-    if(/lynk\.id/i.test(h)){ var s=h.split("?")[0].replace(/\/$/,"").split("/").pop(); k="klik_"+(M[s]||s.slice(0,20)); }
-    else if(/cek-formasi/i.test(h)) k="klik_web";
-    else if(/tryout/i.test(h)) k="klik_tryout";
-    else if(/instagram\.com/i.test(h)) k="klik_ig";
-    if(k) send("landing_"+k);
-  },true);
-  // setelah landing selesai dimuat, unduh duluan halaman tujuan berikutnya: mode SKD -> tryout (ringan), mode formasi -> web Cari Formasi
-  addEventListener("load",function(){ setTimeout(function(){ (document.documentElement.getAttribute("data-fase")==="skd"?["/tryout/","/tryout/paket/index.json"]:["/cek-formasi/","/cek-formasi/data-formasi.json"]).forEach(function(u,i){
-    var l=document.createElement("link"); l.rel="prefetch"; l.href=u; if(i) { l.as="fetch"; l.crossOrigin="anonymous"; } document.head.appendChild(l); }); },1200); });
-})();
-</script>
-</body></html>
+(function(){var ig=/Instagram/i.test(navigator.userAgent),fb=/FBAN|FBAV|FB_IAB/i.test(navigator.userAgent),ad=/utm_source=meta/i.test(location.search);sekali("hit-v","view"+(ad?"_ads":ig?"_ig":fb?"_fb":""));
+var D={"TWK": ["Nilai instrumental", "Penjabaran nilai dasar Pancasila ke dalam peraturan perundang-undangan beserta lembaga pelaksananya.", "Nilai dasar itu resep. Nilai instrumental itu cara masaknya: boleh disesuaikan, asal resepnya tetap."], "TIU": ["Deret bertingkat", "Barisan bilangan yang selisih antarsukunya membentuk pola tersendiri.", "Kayak naik tangga. Ukur dulu jarak tiap anak tangganya, baru tebak anak tangga berikutnya."], "TKP": ["Jawaban bernilai 5", "Respons yang proaktif, solutif, profesional, kolaboratif, dan adil dalam situasi kerja.", "Ada air tumpah. Cuma lapor = 3. Dipel = 4. Dipel, lalu dicari sumber bocornya = 5."]},s="TWK",bayi=true,sentuh=false,$=function(i){return document.getElementById(i)},isi=$("isi");
+function gambar(g){$("ist").textContent=D[s][0];isi.textContent=D[s][bayi?2:1];isi.className="isi "+(bayi?"bayi":"buku");if(g){void isi.offsetWidth;isi.classList.add("gerak")}$("bBuku").setAttribute("aria-pressed",!bayi);$("bBayi").setAttribute("aria-pressed",bayi);[].forEach.call($("sub").children,function(b){b.setAttribute("aria-pressed",b.textContent===s)})}
+function pakai(){if(!sentuh){sentuh=true;hit("bayi_ketuk")}}
+$("bBuku").onclick=function(){pakai();bayi=false;gambar(1)};$("bBayi").onclick=function(){pakai();bayi=true;gambar(1)};
+$("sub").onclick=function(e){var b=e.target.closest("button");if(b){pakai();s=b.textContent;gambar(1)}};
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){bayi=false;gambar();setTimeout(function(){if(!sentuh){bayi=true;gambar(1)}},1900)}
+if(Date.now()>Date.parse("2026-12-27T23:59:59+07:00")){$("web").hidden=true;$("tDaftar").hidden=true}
+addEventListener("load",function(){setTimeout(function(){["/tryout/","/bundle/"].forEach(function(u){var l=document.createElement("link");l.rel="prefetch";l.href=u;document.head.appendChild(l)})},1200)})})();</script></body></html>
